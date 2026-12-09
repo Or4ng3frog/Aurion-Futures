@@ -8,8 +8,11 @@ export function generateStaticParams() {
   return tools.map((t) => ({ slug: t.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const tool = getTool(params.slug);
+type PageProps = { params: Promise<{ slug: string }> };
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const tool = getTool(slug);
   if (!tool) return { title: 'Tool not found' };
   const title = `${tool.name} Review (${tool.rating.toFixed(1)}/5)`;
   const url = `/tools/${tool.slug}`;
@@ -76,8 +79,9 @@ function StarRow({ rating }: { rating: number }) {
   );
 }
 
-export default function ToolPage({ params }: { params: { slug: string } }) {
-  const tool = getTool(params.slug);
+export default async function ToolPage({ params }: PageProps) {
+  const { slug } = await params;
+  const tool = getTool(slug);
   if (!tool) notFound();
 
   const related = tools.filter((t) => t.slug !== tool.slug).slice(0, 3);

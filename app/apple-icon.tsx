@@ -2,7 +2,6 @@ import { ImageResponse } from 'next/og';
 import { brandMarkDataUri } from './lib/brand-mark';
 
 // Apple touch icon — generated from the same brand mark (real PNG).
-export const runtime = 'edge';
 export const size = { width: 180, height: 180 };
 export const contentType = 'image/png';
 

@@ -2,7 +2,6 @@ import { ImageResponse } from 'next/og';
 import { brandMarkDataUri, BRAND } from './lib/brand-mark';
 
 // Default OpenGraph / share image — generated from the brand mark.
-export const runtime = 'edge';
 export const alt = 'Aurion Future — Curated AI Tools, Tested & Recommended';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';

@@ -33,15 +33,24 @@ export default function PrivacyPolicyPage() {
 
       <h2>3. Hosting</h2>
       <p>
-        This website is hosted by an external service provider (the &ldquo;host&rdquo;).
-        Personal data collected on this website is stored on the host&rsquo;s servers. This may
-        include IP addresses, contact requests, meta and communication data, and other data
-        generated through the operation of a website. The host is used for the purpose of
-        fulfilling our contractual obligations toward our potential and existing visitors
-        (Art. 6 (1)(b) GDPR) and in the interest of a secure, fast and efficient provision of
-        our online offering by a professional provider (Art. 6 (1)(f) GDPR). Our host will
-        only process your data to the extent necessary to fulfil its performance obligations
-        and will follow our instructions with respect to such data.
+        This website is hosted by Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723,
+        USA (&ldquo;Vercel&rdquo;). When you visit the website, Vercel processes the data
+        required to deliver it &mdash; in particular IP addresses, request metadata and the
+        server log files listed below &mdash; on its servers and content delivery network.
+        Hosting is based on our legitimate interest in a secure, fast and efficient provision
+        of our online offering by a professional provider (Art. 6 (1)(f) GDPR) and, where
+        applicable, on Art. 6 (1)(b) GDPR. We have concluded a data processing agreement with
+        Vercel in accordance with Art. 28 GDPR.
+      </p>
+      <p>
+        Data may be transferred to the USA. Vercel Inc. is certified under the EU&ndash;US Data
+        Privacy Framework, which the European Commission has recognised as providing an
+        adequate level of protection (Art. 45 GDPR); in addition, Standard Contractual Clauses
+        apply. Further information:{' '}
+        <a href="https://vercel.com/legal/privacy-notice" target="_blank" rel="noopener noreferrer">
+          vercel.com/legal/privacy-notice
+        </a>
+        .
       </p>
 
       <h2>4. Server Log Files</h2>

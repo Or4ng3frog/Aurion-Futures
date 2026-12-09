@@ -9,8 +9,11 @@ export function generateStaticParams() {
   return posts.map((p) => ({ slug: p.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const post = getPost(params.slug);
+type PageProps = { params: Promise<{ slug: string }> };
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const post = getPost(slug);
   if (!post) return { title: 'Article not found' };
   const url = `/blog/${post.slug}`;
   return {
@@ -34,8 +37,9 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   };
 }
 
-export default function ArticlePage({ params }: { params: { slug: string } }) {
-  const post = getPost(params.slug);
+export default async function ArticlePage({ params }: PageProps) {
+  const { slug } = await params;
+  const post = getPost(slug);
   if (!post) notFound();
 
   const more = posts.filter((p) => p.slug !== post.slug).slice(0, 2);

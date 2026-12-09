@@ -5,7 +5,7 @@ import {
   ArrowRight,
   Sparkles,
   BadgeCheck,
-  CalendarClock,
+  BookOpen,
   Lightbulb,
   PenLine,
   Mic,
@@ -15,6 +15,7 @@ import {
   type LucideIcon
 } from 'lucide-react';
 import { heroMetrics, stackNodes } from '../../lib/home-content';
+import { posts } from '../../lib/posts';
 
 const EASE: [number, number, number, number] = [0.21, 0.65, 0.27, 1];
 
@@ -215,11 +216,11 @@ function CommandCenter() {
         </ul>
       </div>
 
-      {/* ── bottom metrics — clean 3-column grid (Updated lives here now) ── */}
+      {/* ── bottom metrics — clean 3-column grid  ── */}
       <div className="mt-5 grid grid-cols-3 gap-2 border-t border-white/10 pt-4">
         <Metric value="7" label="Tools" />
         <Metric value="6" label="Stages" />
-        <Metric value="Weekly" label="Updated" icon={<CalendarClock className="h-3.5 w-3.5 text-glow" />} />
+        <Metric value={String(posts.length)} label="Guides" icon={<BookOpen className="h-3.5 w-3.5 text-glow" />} />
       </div>
     </div>
   );

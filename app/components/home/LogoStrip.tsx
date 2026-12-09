@@ -1,4 +1,5 @@
-import { tools, logoFor } from '../../lib/tools';
+import { tools } from '../../lib/tools';
+import ToolLogo from '../ToolLogo';
 import { trustLogos } from '../../lib/home-content';
 import { Reveal } from './motion';
 
@@ -23,12 +24,7 @@ export default function LogoStrip() {
                 key={t.slug}
                 className="group inline-flex items-center gap-2.5 rounded-full border border-white/10 bg-white/[0.03] px-4 py-2.5 backdrop-blur-md transition hover:border-white/20 hover:bg-white/[0.06]"
               >
-                <img
-                  src={logoFor(t.domain)}
-                  alt=""
-                  loading="lazy"
-                  className="h-5 w-5 rounded opacity-90 transition group-hover:opacity-100"
-                />
+                <ToolLogo slug={t.slug} name={t.name} className="h-5 w-5 opacity-90 transition group-hover:opacity-100" />
                 <span className="text-sm font-medium text-slate-200">{t.name}</span>
               </div>
             ))}

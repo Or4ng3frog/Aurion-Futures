@@ -2,7 +2,8 @@
 
 import { motion } from 'framer-motion';
 import { Lightbulb, PenLine, Mic, Video, Layout, Workflow, type LucideIcon } from 'lucide-react';
-import { tools, logoFor } from '../../lib/tools';
+import { tools } from '../../lib/tools';
+import ToolLogo from '../ToolLogo';
 import { workflow } from '../../lib/home-content';
 import { Reveal, StaggerGroup, StaggerItem } from './motion';
 
@@ -73,7 +74,7 @@ export default function WorkflowSection() {
                         href={`/tools/${t.slug}`}
                         className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04] px-2.5 py-1 text-xs font-medium text-slate-200 transition hover:border-iris/40 hover:text-slate-50"
                       >
-                        <img src={logoFor(t.domain)} alt="" loading="lazy" className="h-3.5 w-3.5 rounded" />
+                        <ToolLogo slug={t.slug} name={t.name} className="h-3.5 w-3.5" />
                         {t.name}
                       </a>
                     ))}

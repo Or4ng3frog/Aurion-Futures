@@ -2,7 +2,8 @@
 
 import { motion } from 'framer-motion';
 import { Star, ArrowUpRight, Target, Zap, Eye } from 'lucide-react';
-import { logoFor, affiliateLink, type Tool } from '../../lib/tools';
+import { affiliateLink, type Tool } from '../../lib/tools';
+import ToolLogo from '../ToolLogo';
 
 export default function ToolCard({ tool }: { tool: Tool }) {
   return (
@@ -23,7 +24,7 @@ export default function ToolCard({ tool }: { tool: Tool }) {
       {/* header */}
       <div className="flex items-center gap-3.5">
         <div className="grid h-12 w-12 shrink-0 place-items-center rounded-xl border border-white/10 bg-white/[0.04]">
-          <img src={logoFor(tool.domain)} alt={`${tool.name} logo`} loading="lazy" className="h-7 w-7 rounded" />
+          <ToolLogo slug={tool.slug} name={tool.name} className="h-7 w-7" />
         </div>
         <div className="min-w-0">
           <h3 className="font-display text-xl font-semibold tracking-tight text-slate-50">{tool.name}</h3>

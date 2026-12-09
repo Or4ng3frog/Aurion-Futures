@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Shell from '../../components/Shell';
-import { tools, getTool, logoFor, affiliateLink } from '../../lib/tools';
+import { tools, getTool, affiliateLink } from '../../lib/tools';
+import ToolLogo from '../../components/ToolLogo';
 
 export function generateStaticParams() {
   return tools.map((t) => ({ slug: t.slug }));
@@ -123,7 +124,7 @@ export default function ToolPage({ params }: { params: { slug: string } }) {
           <div>
             <div className="flex items-center gap-4">
               <div className="grid h-16 w-16 shrink-0 place-items-center rounded-2xl border border-white/10 bg-white/[0.04]">
-                <img src={logoFor(tool.domain)} alt={`${tool.name} logo`} className="h-9 w-9 rounded" />
+                <ToolLogo slug={tool.slug} name={tool.name} className="h-9 w-9" />
               </div>
               <div>
                 <p className="text-[0.7rem] font-bold uppercase tracking-[0.22em] text-gold">
@@ -257,7 +258,7 @@ export default function ToolPage({ params }: { params: { slug: string } }) {
                 className="glass border-glow group flex h-full flex-col rounded-2xl p-5 transition hover:-translate-y-1 hover:bg-white/[0.05]">
                 <div className="flex items-center gap-3">
                   <div className="grid h-10 w-10 shrink-0 place-items-center rounded-lg border border-white/10 bg-white/[0.04]">
-                    <img src={logoFor(r.domain)} alt="" className="h-6 w-6 rounded" />
+                    <ToolLogo slug={r.slug} name={r.name} className="h-6 w-6" />
                   </div>
                   <span className="font-display text-lg font-semibold text-slate-50">{r.name}</span>
                 </div>

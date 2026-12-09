@@ -17,7 +17,7 @@ export type Category =
 export type Tool = {
   slug: string;             // URL: /tools/<slug>
   name: string;
-  domain: string;           // drives the auto-loaded brand logo + visible URL
+  domain: string;           // visible URL (logos: app/lib/tool-logos.ts)
   category: Category;
   url: string;              // real destination website (reference + SEO)
   shortUrl?: string;        // <-- YOUR Short.io tracking link; used for clicks when set
@@ -325,7 +325,3 @@ export function affiliateLink(tool: Tool) {
   return tool.shortUrl && tool.shortUrl.startsWith('http') ? tool.shortUrl : tool.url;
 }
 
-// Brand logo loaded straight from the tool's domain — no local asset needed.
-export function logoFor(domain: string) {
-  return `https://www.google.com/s2/favicons?domain=${domain}&sz=128`;
-}

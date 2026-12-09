@@ -5,6 +5,8 @@
    reference tools by slug so there is a single source of truth.
    ========================================================================== */
 
+import { posts } from './posts';
+
 export const nav = [
   { label: 'The Stack', href: '/#stack' },
   { label: 'How we pick', href: '/#how-we-pick' },
@@ -15,7 +17,7 @@ export const nav = [
 export const heroMetrics = [
   { value: '7', label: 'Curated tools' },
   { value: '6', label: 'Workflow stages' },
-  { value: 'Weekly', label: 'New breakdowns' },
+  { value: String(posts.length), label: 'In-depth guides' },
   { value: '100%', label: 'Affiliate-disclosed' }
 ];
 
@@ -29,7 +31,7 @@ export const stackNodes = [
   { key: 'automation', label: 'Automation', accent: 'glow' as const }
 ];
 
-/* Trust strip — references the same tools by slug (logos via lib/tools logoFor). */
+/* Trust strip — references the same tools by slug (logos via components/ToolLogo). */
 export const trustLogos = [
   'synthesia',
   'elevenlabs',
@@ -113,28 +115,6 @@ export const principles = [
     icon: 'Rocket' as const,
     title: 'Built for momentum',
     body: 'Every pick is chosen to help creators, traders and founders ship faster — this week, not someday. Velocity is the whole point.'
-  }
-];
-
-/* Journal teaser — upcoming breakdowns. */
-export const journal = [
-  {
-    tag: 'Video',
-    readTime: '8 min',
-    title: '7 AI tools that replaced my whole content team',
-    blurb: 'The exact stack behind a faceless channel — and the three we dropped.'
-  },
-  {
-    tag: 'Automation',
-    readTime: '6 min',
-    title: 'I let AI run my automations for 30 days',
-    blurb: 'What broke, what saved hours, and the guardrails that actually mattered.'
-  },
-  {
-    tag: 'Voice',
-    readTime: '5 min',
-    title: 'The only voice tool that actually sounds human',
-    blurb: 'A blind test across five generators — and why one wins every time.'
   }
 ];
 

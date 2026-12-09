@@ -12,7 +12,7 @@ export default function PrivacyPolicyPage() {
     <LegalPage
       title="Privacy Policy"
       intro="We take the protection of your personal data seriously. This policy explains what data we process, why, and the rights you have under the General Data Protection Regulation (GDPR)."
-      lastUpdated="May 2026"
+      lastUpdated="December 2026"
     >
       <h2>1. Controller</h2>
       <p>
@@ -97,7 +97,31 @@ export default function PrivacyPolicyPage() {
         future. You can also configure your browser to refuse cookies.
       </p>
 
-      <h2>8. Your Rights</h2>
+      <h2 id="analytics">8. Web Analytics (Google Analytics 4)</h2>
+      <p>
+        With your consent, this website uses Google Analytics 4, a web analytics service
+        provided by Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland
+        (&ldquo;Google&rdquo;). Google Analytics uses cookies and similar technologies to
+        analyse how visitors use the website (e.g. pages viewed, time on page, approximate
+        location, device and browser information). IP addresses are truncated within the EU
+        before any storage. The information generated may be transferred to and processed on
+        servers of Google LLC in the USA; Google LLC is certified under the EU&ndash;US Data
+        Privacy Framework, and Standard Contractual Clauses apply as an additional safeguard.
+      </p>
+      <p>
+        Google Analytics is <strong>only loaded after you click &ldquo;Accept&rdquo;</strong>{' '}
+        in our cookie banner. The legal basis is your consent (Art. 6 (1)(a) GDPR and
+        &sect; 25 (1) TDDDG). You can withdraw your consent at any time with effect for the
+        future via the &ldquo;Cookie settings&rdquo; link in the footer; analytics cookies
+        are then deleted. Google Analytics data is retained for 14 months. Further
+        information:{' '}
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+          policies.google.com/privacy
+        </a>
+        .
+      </p>
+
+      <h2>9. Your Rights</h2>
       <p>You have the following rights regarding your personal data:</p>
       <ul>
         <li>Right of access (Art. 15 GDPR)</li>
@@ -115,14 +139,14 @@ export default function PrivacyPolicyPage() {
         State of your residence, place of work or place of the alleged infringement.
       </p>
 
-      <h2>9. Data Security</h2>
+      <h2>10. Data Security</h2>
       <p>
         This site uses SSL/TLS encryption for security reasons and to protect the transmission
         of confidential content. You can recognise an encrypted connection by the
         &ldquo;https://&rdquo; prefix in the address bar of your browser.
       </p>
 
-      <h2>10. Changes to this Policy</h2>
+      <h2>11. Changes to this Policy</h2>
       <p>
         We reserve the right to amend this privacy policy so that it always complies with
         current legal requirements or to reflect changes to our services. The current version

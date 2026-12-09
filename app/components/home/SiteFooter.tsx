@@ -1,5 +1,6 @@
 import { footerLinks } from '../../lib/home-content';
 import Logo from '../Logo';
+import { CookieSettingsButton } from '../ConsentManager';
 
 export default function SiteFooter() {
   const year = new Date().getFullYear();
@@ -23,7 +24,11 @@ export default function SiteFooter() {
           </div>
 
           <FooterColumn title="Explore" links={footerLinks.navigation} />
-          <FooterColumn title="Legal" links={footerLinks.legal} />
+          <FooterColumn title="Legal" links={footerLinks.legal}>
+            <li>
+              <CookieSettingsButton className="text-left transition hover:text-gold" />
+            </li>
+          </FooterColumn>
         </div>
 
         <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-white/10 pt-7 text-sm text-slate-500 sm:flex-row sm:items-center">
@@ -50,10 +55,12 @@ export default function SiteFooter() {
 
 function FooterColumn({
   title,
-  links
+  links,
+  children
 }: {
   title: string;
   links: { label: string; href: string }[];
+  children?: React.ReactNode;
 }) {
   return (
     <div>
@@ -66,6 +73,7 @@ function FooterColumn({
             </a>
           </li>
         ))}
+        {children}
       </ul>
     </div>
   );

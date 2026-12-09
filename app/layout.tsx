@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from 'next';
-import Script from 'next/script';
 import { site } from './lib/site';
+import ConsentManager from './components/ConsentManager';
 
 // Self-hosted fonts (no runtime Google Fonts dependency)
 import '@fontsource/fraunces/400.css';
@@ -66,24 +66,12 @@ export const viewport: Viewport = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  const GA_ID = 'G-0WD6TJD30W';
   return (
     <html lang="en">
       <body>
         {children}
-        {/* Google Analytics (GA4) */}
-        <Script
-          src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
-          strategy="afterInteractive"
-        />
-        <Script id="ga4-init" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', '${GA_ID}');
-          `}
-        </Script>
+        {/* Cookie banner — GA4 is only loaded after explicit consent */}
+        <ConsentManager />
       </body>
     </html>
   );

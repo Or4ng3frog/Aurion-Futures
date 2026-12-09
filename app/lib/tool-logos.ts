@@ -1,7 +1,7 @@
 /* ==========================================================================
    Self-hosted brand marks for the tool logos (no third-party requests).
    Paths are 24x24 monochrome glyphs from Simple Icons (CC0, simpleicons.org).
-   Tools without an entry fall back to a typographic monogram.
+   Tools without an entry show their name only (no placeholder mark).
 
    To add a real logo: paste a single-colour 24x24 SVG path under the tool's
    slug (e.g. from the vendor's press kit, simplified to one path).

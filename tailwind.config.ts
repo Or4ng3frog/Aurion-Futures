@@ -16,7 +16,8 @@ const config: Config = {
         ink2: '#403A33',       // secondary text
         ink3: '#6E665B',       // muted/labels
         line: '#D8CFBF',       // hairline borders on paper
-        amber: '#B6541E',      // burnt-amber primary accent
+        amber: '#B6541E',      // burnt-amber accent (decorative / large type only)
+        amberInk: '#9A4416',   // text-safe amber: 5.7:1 on paper (WCAG AA)
         amberSoft: '#C9743F',  // hover/lighter
         forest: '#2B3A2E',     // deep editorial green for contrast blocks
         cream: '#FBF8F2',      // card surface

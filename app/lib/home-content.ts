@@ -21,16 +21,6 @@ export const heroMetrics = [
   { value: '100%', label: 'Affiliate-disclosed' }
 ];
 
-/* The six command-center workflow nodes shown in the hero visual. */
-export const stackNodes = [
-  { key: 'idea', label: 'Idea', accent: 'iris' as const },
-  { key: 'script', label: 'Script', accent: 'iris' as const },
-  { key: 'voice', label: 'Voice', accent: 'gold' as const },
-  { key: 'video', label: 'Video', accent: 'gold' as const },
-  { key: 'landing', label: 'Landing Page', accent: 'glow' as const },
-  { key: 'automation', label: 'Automation', accent: 'glow' as const }
-];
-
 /* Trust strip — references the same tools by slug (logos via components/ToolLogo). */
 export const trustLogos = [
   'synthesia',

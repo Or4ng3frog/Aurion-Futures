@@ -115,20 +115,20 @@ export default function ConsentManager() {
           aria-describedby="consent-text"
           className="fixed inset-x-3 bottom-3 z-[100] sm:inset-x-auto sm:bottom-5 sm:right-5 sm:max-w-md"
         >
-          <div className="rounded-2xl border border-white/10 bg-night-700/95 p-5 text-slate-300 shadow-glass-lift backdrop-blur-xl sm:p-6">
+          <div className="border border-line border-t-2 border-t-ink bg-cream p-5 text-ink2 shadow-lift sm:p-6">
             <p
               id="consent-title"
-              className="font-display text-lg font-semibold tracking-tight text-white"
+              className="font-display text-xl font-semibold tracking-tight text-ink"
             >
               Your privacy, your call
             </p>
-            <p id="consent-text" className="mt-2 text-sm leading-6 text-slate-400">
+            <p id="consent-text" className="mt-2 text-sm leading-6 text-ink2">
               We&rsquo;d like to use Google Analytics to understand which reviews are
               useful. It only loads if you accept &mdash; you can change your choice any
               time via &ldquo;Cookie settings&rdquo; in the footer. Details in our{' '}
               <a
                 href="/privacy-policy#analytics"
-                className="font-medium text-gold underline-offset-4 hover:underline"
+                className="font-semibold text-amberInk underline underline-offset-2 hover:text-ink"
               >
                 Privacy Policy
               </a>
@@ -138,14 +138,14 @@ export default function ConsentManager() {
               <button
                 type="button"
                 onClick={() => decide('denied')}
-                className="rounded-full border border-white/15 bg-white/5 px-4 py-2.5 text-sm font-semibold text-slate-100 transition hover:border-white/30 hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold/60"
+                className="rounded-full border border-ink px-4 py-2.5 text-sm font-semibold text-ink transition hover:bg-ink hover:text-paper"
               >
                 Reject
               </button>
               <button
                 type="button"
                 onClick={() => decide('granted')}
-                className="rounded-full border border-white/15 bg-white/5 px-4 py-2.5 text-sm font-semibold text-slate-100 transition hover:border-white/30 hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold/60"
+                className="rounded-full border border-ink px-4 py-2.5 text-sm font-semibold text-ink transition hover:bg-ink hover:text-paper"
               >
                 Accept
               </button>

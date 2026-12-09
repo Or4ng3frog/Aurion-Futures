@@ -1,9 +1,7 @@
-'use client';
-
-import { ArrowUpRight, Clock } from 'lucide-react';
+import Image from 'next/image';
 import { socials } from '../../lib/home-content';
 import { posts } from '../../lib/posts';
-import { Reveal, StaggerGroup, StaggerItem } from './motion';
+import { postCover } from '../../lib/media';
 
 /* Homepage teaser for the Journal — reads the real, published posts from
    app/lib/posts.ts (newest first), so it can never promise content that
@@ -12,90 +10,62 @@ export default function JournalSection() {
   const latest = [...posts].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3);
 
   return (
-    <section className="relative border-y border-white/[0.06] bg-white/[0.012]">
-      <div className="mx-auto max-w-6xl px-5 py-20 lg:px-8 lg:py-28">
-        <Reveal>
-          <div className="flex flex-col gap-7 md:flex-row md:items-end md:justify-between">
-            <div className="max-w-2xl">
-              <p className="eyebrow text-xs font-semibold uppercase tracking-[0.28em] text-glow">The Journal</p>
-              <h2 className="mt-3 font-display text-4xl font-semibold tracking-tight text-slate-50 md:text-5xl">
-                Honest breakdowns,{' '}
-                <span className="text-gradient-cool">from real use.</span>
-              </h2>
-              <p className="mt-4 max-w-xl leading-8 text-slate-400">
-                Guides, comparisons and workflows built from the tools we actually run —
-                what we kept, what we dropped, and why.
-              </p>
-            </div>
+    <section className="border-t border-line bg-paper2/60">
+      <div className="mx-auto max-w-6xl px-5 py-20 lg:px-8 lg:py-24">
+        <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+          <div className="max-w-2xl">
+            <p className="kicker text-amberInk">04 — The journal</p>
+            <h2 className="mt-4 font-display text-5xl font-medium leading-[1.02] tracking-[-0.03em] text-ink">
+              Honest breakdowns, <em className="font-normal text-amberInk">from real use.</em>
+            </h2>
+          </div>
+          <a href="/blog" className="shrink-0 text-sm font-semibold text-ink">
+            <span className="link-draw">All articles</span> →
+          </a>
+        </div>
 
-            <div className="flex flex-wrap gap-2.5">
-              {socials.map((s) => (
-                <a
-                  key={s.label}
-                  href={s.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-4 py-2.5 text-sm font-medium text-slate-200 backdrop-blur-md transition hover:border-white/25 hover:bg-white/[0.06]"
-                >
-                  {s.label}
-                  <ArrowUpRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+        <div className="mt-12 grid gap-x-6 gap-y-12 md:grid-cols-3">
+          {latest.map((post) => {
+            const cover = postCover(post.slug);
+            return (
+              <article key={post.slug} className="group">
+                <a href={`/blog/${post.slug}`} className="block">
+                  {cover && (
+                    <div className="img-zoom overflow-hidden bg-paper2">
+                      <Image
+                        src={cover.src}
+                        width={cover.width}
+                        height={cover.height}
+                        alt={cover.alt}
+                        sizes="(min-width: 768px) 360px, 100vw"
+                        className="aspect-[3/2] h-auto w-full object-cover"
+                      />
+                    </div>
+                  )}
+                  <div className="mt-5 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.14em] text-ink3">
+                    <span className="text-amberInk">{post.category}</span>
+                    <span aria-hidden>·</span>
+                    <time dateTime={post.date}>{post.dateLabel}</time>
+                  </div>
+                  <h3 className="mt-2 font-display text-2xl font-semibold leading-snug tracking-tight text-ink">
+                    <span className="link-draw">{post.title}</span>
+                  </h3>
+                  <p className="mt-2 line-clamp-3 leading-7 text-ink2">{post.description}</p>
+                  <p className="mt-3 text-sm text-ink3">{post.readingTime}</p>
                 </a>
-              ))}
-            </div>
-          </div>
-        </Reveal>
+              </article>
+            );
+          })}
+        </div>
 
-        <StaggerGroup className="mt-12 grid gap-5 md:grid-cols-3">
-          {latest.map((post, i) => (
-            <StaggerItem key={post.slug}>
-              <a
-                href={`/blog/${post.slug}`}
-                className="glass border-glow group flex h-full flex-col rounded-2xl p-6 transition hover:bg-white/[0.05]"
-              >
-                <div className="flex items-baseline justify-between gap-3 border-b border-white/10 pb-4">
-                  <span className="font-display text-3xl font-semibold leading-none tracking-tight text-white/15 transition group-hover:text-gold/40">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
-                  <time dateTime={post.date} className="text-xs font-medium text-slate-400">
-                    {post.dateLabel}
-                  </time>
-                </div>
-
-                <div className="mt-5 flex items-center gap-3 text-[0.68rem] font-semibold uppercase tracking-[0.12em] text-slate-400">
-                  <span className="text-iris">{post.category}</span>
-                  <span className="inline-flex items-center gap-1">
-                    <Clock className="h-3 w-3" />
-                    {post.readingTime}
-                  </span>
-                </div>
-
-                <h3 className="mt-2.5 font-display text-xl font-semibold leading-snug tracking-tight text-slate-50 transition group-hover:text-gold">
-                  {post.title}
-                </h3>
-                <p className="mt-3 line-clamp-3 flex-1 text-sm leading-7 text-slate-400">
-                  {post.description}
-                </p>
-
-                <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-gold">
-                  Read the article
-                  <ArrowUpRight className="h-4 w-4 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                </span>
-              </a>
-            </StaggerItem>
-          ))}
-        </StaggerGroup>
-
-        <Reveal>
-          <div className="mt-8 flex justify-center">
-            <a
-              href="/blog"
-              className="inline-flex items-center gap-2 text-sm font-semibold text-slate-300 transition hover:text-gold"
-            >
-              All articles
-              <ArrowUpRight className="h-4 w-4" />
+        <div className="mt-14 flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-line pt-6 text-sm">
+          <span className="font-semibold text-ink2">Follow along:</span>
+          {socials.map((s) => (
+            <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" className="font-semibold text-ink">
+              <span className="link-draw">{s.label}</span> ↗
             </a>
-          </div>
-        </Reveal>
+          ))}
+        </div>
       </div>
     </section>
   );

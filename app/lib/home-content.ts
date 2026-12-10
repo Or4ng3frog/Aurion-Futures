@@ -9,6 +9,7 @@ export const nav = [
   { label: 'The Stack', href: '/#stack' },
   { label: 'How we pick', href: '/#how-we-pick' },
   { label: 'Journal', href: '/blog' },
+  { label: 'About', href: '/about' },
   { label: 'Contact', href: '/contact' }
 ];
 

@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     { path: '', priority: 1.0, freq: 'weekly' as const },
     { path: '/blog', priority: 0.6, freq: 'weekly' as const },
+    { path: '/about', priority: 0.5, freq: 'yearly' as const },
     { path: '/contact', priority: 0.4, freq: 'yearly' as const },
     { path: '/imprint', priority: 0.2, freq: 'yearly' as const },
     { path: '/privacy-policy', priority: 0.2, freq: 'yearly' as const },

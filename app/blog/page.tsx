@@ -19,13 +19,11 @@ export default function BlogPage() {
     <Shell>
       <div className="mx-auto max-w-6xl px-5 lg:px-8">
         <section className="border-b border-ink py-14 lg:py-20">
-          <p className="kicker text-amberInk">The journal</p>
-          <h1 className="mt-4 font-display text-5xl font-medium leading-[1.02] tracking-[-0.03em] text-ink md:text-7xl">
-            Notes from <em className="font-normal text-amberInk">the stack.</em>
+                    <h1 className="mt-4 font-display text-5xl font-medium leading-[1.02] tracking-[-0.03em] text-ink md:text-7xl">
+            Journal
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-8 text-ink2">
-            Guides, comparisons and workflows for building with AI — written from real use, not
-            press releases.
+            Guides, comparisons and workflows for the tools on our shortlist.
           </p>
         </section>
 

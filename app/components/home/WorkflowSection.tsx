@@ -8,13 +8,12 @@ export default function WorkflowSection() {
       <div className="grid gap-8 lg:grid-cols-12">
         <div className="lg:col-span-4">
           <div className="lg:sticky lg:top-28">
-            <p className="kicker text-amberInk">03 — The workflow</p>
-            <h2 className="mt-4 font-display text-5xl font-medium leading-[1.02] tracking-[-0.03em] text-ink">
-              From idea to launch, <em className="font-normal text-amberInk">one stack.</em>
+            <p className="kicker text-amberInk">The workflow</p>
+            <h2 className="mt-4 font-display text-4xl font-medium leading-[1.08] tracking-[-0.025em] text-ink md:text-5xl">
+              Which tool we use at each step
             </h2>
             <p className="mt-5 leading-8 text-ink2">
-              Six stages, each mapped to the exact tool we reach for — so you can see how the
-              whole thing fits together before you commit to any of it.
+              Six steps from idea to published content, and the tool we use for each one.
             </p>
           </div>
         </div>

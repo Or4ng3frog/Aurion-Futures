@@ -46,13 +46,13 @@ export const tools: Tool[] = [
     category: 'Video',
     url: 'https://www.synthesia.io/',
     shortUrl: 'https://go.aurionfuture.com/synthesia',
-    tagline: 'Turn a script into a polished presenter video — no camera, no studio.',
-    blurb: 'AI avatar videos for marketing, onboarding and sales — no camera required.',
+    tagline: 'Turn a script into a presenter video without a camera or studio.',
+    blurb: 'AI avatar videos for marketing, onboarding and sales. No camera required.',
     rating: 4.6,
     pricingFrom: 'from $18/mo',
     bestFor: 'Faceless channels, course intros and product explainers.',
     whyWeUse: 'It is the fastest path from a written script to a clean talking-head video we have found.',
-    watchOut: 'Avatars still read as AI on close-ups — best for B-roll-heavy edits, not raw monologue.',
+    watchOut: 'Avatars still read as AI on close-ups. Works best in B-roll-heavy edits, not long monologues.',
     tag: "Editor's pick",
     verdict:
       'Synthesia is the most production-ready AI video tool we tested. If your bottleneck is “I do not want to be on camera,” it removes that overnight — with the caveat that the avatars are convincing in motion but not yet flawless in tight shots.',
@@ -86,13 +86,13 @@ export const tools: Tool[] = [
     category: 'Voice',
     url: 'https://elevenlabs.io/',
     shortUrl: 'https://go.aurionfuture.com/elevenlabs',
-    tagline: 'The most natural AI voiceover we have heard — full stop.',
+    tagline: 'The most natural AI voiceover we have tested.',
     blurb: 'Strikingly natural AI voiceover for shorts, podcasts and product demos.',
     rating: 4.8,
     pricingFrom: 'from $5/mo',
     bestFor: 'Voiceovers for shorts, narration and audiobook-style content.',
     whyWeUse: 'The voice quality is the single thing our audience asks us about most often.',
-    watchOut: 'Cloning a voice well needs a clean sample — garbage in, garbage out.',
+    watchOut: 'Voice cloning needs a clean, noise-free sample to sound right.',
     verdict:
       'ElevenLabs is the rare AI tool that clears the "uncanny" bar. The voices breathe, pause and emphasise like a person, which makes it the default choice for any project where audio carries the message.',
     pros: [
@@ -131,7 +131,7 @@ export const tools: Tool[] = [
     pricingFrom: 'from $19/mo',
     bestFor: 'Repurposing long videos and blog posts into social clips.',
     whyWeUse: 'It is our go-to for turning a single recording into a week of posts.',
-    watchOut: 'Auto-clip selection is a strong first draft, not a final cut — review before posting.',
+    watchOut: 'Auto-selected clips are a first draft. Review every cut before posting.',
     verdict:
       'Pictory is a repurposing engine. It will not replace an editor for hero content, but for volume — chopping a long video or article into many short, captioned clips — it saves hours every week.',
     pros: [
@@ -209,7 +209,7 @@ export const tools: Tool[] = [
     pricingFrom: 'from $25/mo',
     bestFor: 'Marketers running paid social and search who need creative volume fast.',
     whyWeUse: 'The Creative Scoring AI lets us rank variations before spending budget on them.',
-    watchOut: 'Credits are use-it-or-lose-it and editing flexibility is limited — check billing terms carefully.',
+    watchOut: 'Unused credits expire and editing is limited. Check the billing terms before you subscribe.',
     verdict:
       'AdCreative.ai is built for one thing: producing a high volume of conversion-oriented ad creatives quickly, then predicting which will perform. It is a genuine speed tool for paid-media teams — provided you go in clear-eyed about its credit system and limited editing.',
     pros: [
@@ -249,7 +249,7 @@ export const tools: Tool[] = [
     pricingFrom: 'from $5/mo',
     bestFor: 'Landing pages and portfolios that need to look high-end fast.',
     whyWeUse: 'It is where we send anyone who needs a real, polished site this weekend.',
-    watchOut: 'For complex web apps you will outgrow it — it is a site builder, not a framework.',
+    watchOut: 'A site builder, not an app framework. Complex web apps will outgrow it.',
     verdict:
       'Framer hits a sweet spot between design freedom and shipping speed. If you want a site that looks designed rather than templated, without a developer, it is the strongest option we use.',
     pros: [

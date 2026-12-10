@@ -19,13 +19,13 @@ export default function StackSection() {
       <div className="mx-auto max-w-6xl px-5 py-20 lg:px-8 lg:py-24">
         <div className="grid gap-8 lg:grid-cols-12">
           <div className="lg:col-span-7">
-            <p className="kicker text-amberInk">01 — The stack</p>
+            <p className="kicker text-amberInk">The stack</p>
             <h2 className="mt-4 font-display text-5xl font-medium tracking-[-0.03em] text-ink md:text-6xl">
               The shortlist
             </h2>
             <p className="mt-4 max-w-xl text-lg leading-8 text-ink2">
-              Every pick ships with an honest verdict — what it is great at, who it is for, and
-              where it falls short.
+              Each tool comes with who it is for, why we use it and what to watch out for. The
+              full review has pros, cons and pricing.
             </p>
           </div>
 
@@ -61,11 +61,11 @@ export default function StackSection() {
             <aside className="flex flex-col justify-between border-t-2 border-ink bg-paper2 p-6 lg:p-8">
               <div>
                 <p className="font-display text-3xl font-medium leading-tight tracking-tight text-ink">
-                  Missing a tool you swear by?
+                  Missing a tool?
                 </p>
                 <p className="mt-4 leading-7 text-ink2">
-                  Tell us. If it earns a place in our own workflow, it earns a place on this list
-                  — and if it doesn’t, we’ll tell you why.
+                  If you think something belongs on this list, tell us. We use every suggestion in
+                  our own projects before we add it.
                 </p>
               </div>
               <a

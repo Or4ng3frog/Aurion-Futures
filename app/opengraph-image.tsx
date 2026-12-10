@@ -11,7 +11,7 @@ export default function OpengraphImage() {
     title: 'The AI stack we actually use to',
     accent: 'build faster.',
     titleSize: 66,
-    subtitle: 'Tested picks and honest verdicts for creators, traders and founders.',
+    subtitle: 'Reviews of AI tools for video, voice, copy, ads and automation.',
     image: 'hero'
   });
 }

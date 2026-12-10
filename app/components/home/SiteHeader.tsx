@@ -29,7 +29,7 @@ export default function SiteHeader() {
       <div className="border-b border-line bg-paper2/70">
         <p className="mx-auto max-w-6xl px-5 py-2 text-center text-[0.75rem] leading-relaxed text-ink2 lg:px-8">
           <span className="font-bold text-ink">Advertising / Affiliate.</span> Some links on this
-          site are affiliate links — we may earn a commission at no extra cost to you.{' '}
+          site are affiliate links. We may earn a commission at no extra cost to you.{' '}
           <a href="/affiliate-disclosure" className="font-semibold text-amberInk underline underline-offset-2 hover:text-ink">
             Full disclosure
           </a>

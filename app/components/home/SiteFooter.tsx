@@ -7,19 +7,13 @@ export default function SiteFooter() {
   return (
     <footer className="bg-ink text-[#B8AE9F]">
       <div className="mx-auto max-w-6xl px-5 py-16 lg:px-8 lg:py-20">
-        <p className="max-w-3xl font-display text-3xl leading-tight tracking-tight text-paper md:text-4xl">
-          Fewer tools, chosen carefully.{' '}
-          <em className="text-[#E0A673]">That is the whole idea.</em>
-        </p>
-
-        <div className="mt-14 grid gap-10 border-t border-white/15 pt-10 md:grid-cols-[1.6fr_.8fr_.8fr]">
+        <div className="grid gap-10 md:grid-cols-[1.6fr_.8fr_.8fr]">
           <div>
             <a href="/" aria-label="Aurion Future home" className="inline-flex">
               <Logo tone="paper" markClass="h-9 w-9" wordClass="text-xl" />
             </a>
             <p className="mt-4 max-w-sm leading-7">
-              Independent reviews of the AI tools worth your time — for creators, traders and
-              founders building what is next.
+              Independent reviews of AI tools for creators and small teams.
             </p>
             <p className="mt-5 max-w-sm text-sm leading-relaxed">
               Aurion Future contains affiliate links. We may earn a commission on purchases made

@@ -1,15 +1,14 @@
 import Image from 'next/image';
 import { ArrowRight } from 'lucide-react';
-import { heroMetrics } from '../../lib/home-content';
 import { heroImage } from '../../lib/media';
+import { tools } from '../../lib/tools';
 
 export default function Hero() {
   return (
     <section id="top" className="mx-auto max-w-6xl px-5 pt-8 lg:px-8 lg:pt-12">
-      <div className="flex items-center justify-between border-b border-ink pb-3 text-[0.7rem] font-bold uppercase tracking-[0.2em] text-ink2">
-        <span>Independent AI tool reviews</span>
-        <span className="hidden sm:inline">For creators · traders · founders</span>
-      </div>
+      <p className="border-b border-ink pb-3 text-[0.7rem] font-bold uppercase tracking-[0.2em] text-ink2">
+        Independent AI tool reviews
+      </p>
 
       <div className="grid gap-10 py-10 lg:grid-cols-12 lg:gap-12 lg:py-14">
         <div className="rise flex flex-col justify-center lg:col-span-7">
@@ -19,9 +18,8 @@ export default function Hero() {
           </h1>
 
           <p className="mt-7 max-w-xl text-lg leading-8 text-ink2">
-            A short, opinionated list of AI tools — each one tested in our own workflow, with
-            an honest verdict on what it does well and where it falls short. No directory, no
-            pay-to-rank.
+            {tools.length} AI tools for video, voice, copy, ads, websites and automation. Each review
+            says who the tool is for, why we use it and what to watch out for.
           </p>
 
           <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4">
@@ -32,8 +30,8 @@ export default function Hero() {
               Browse the stack
               <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
             </a>
-            <a href="#how-we-pick" className="link-draw pb-0.5 text-sm font-semibold text-ink">
-              How we pick
+            <a href="#how-we-rate" className="link-draw pb-0.5 text-sm font-semibold text-ink">
+              How we rate tools
             </a>
           </div>
         </div>
@@ -50,29 +48,10 @@ export default function Hero() {
               className="aspect-[4/5] h-auto w-full object-cover max-lg:aspect-[4/3]"
             />
           </div>
-          <figcaption className="mt-3 flex gap-2 text-sm italic leading-6 text-ink3">
-            <span className="shrink-0 whitespace-nowrap not-italic font-semibold text-ink2">Fig. 1</span>
-            The working desk — every tool on this page has earned a place on it.
-          </figcaption>
         </figure>
       </div>
 
-      <dl className="grid grid-cols-2 border-y border-ink sm:grid-cols-4">
-        {heroMetrics.map((m, i) => (
-          <div
-            key={m.label}
-            className={[
-              'py-5 sm:px-6',
-              i % 2 === 1 ? 'border-l border-line pl-5' : '',
-              i > 0 ? 'sm:border-l sm:border-line' : 'sm:pl-0',
-              i > 1 ? 'border-t border-line sm:border-t-0' : ''
-            ].join(' ')}
-          >
-            <dt className="font-display text-3xl font-medium leading-none text-ink">{m.value}</dt>
-            <dd className="mt-2 text-xs font-semibold uppercase tracking-[0.14em] text-ink3">{m.label}</dd>
-          </div>
-        ))}
-      </dl>
+      <div className="border-b border-ink" />
     </section>
   );
 }

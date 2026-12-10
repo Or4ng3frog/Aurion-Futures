@@ -120,12 +120,12 @@ export default function ConsentManager() {
               id="consent-title"
               className="font-display text-xl font-semibold tracking-tight text-ink"
             >
-              Your privacy, your call
+              Analytics cookies
             </p>
             <p id="consent-text" className="mt-2 text-sm leading-6 text-ink2">
-              We&rsquo;d like to use Google Analytics to understand which reviews are
-              useful. It only loads if you accept &mdash; you can change your choice any
-              time via &ldquo;Cookie settings&rdquo; in the footer. Details in our{' '}
+              We&rsquo;d like to use Google Analytics to see which reviews people read.
+              It only loads if you accept. You can change your choice any time under
+              &ldquo;Cookie settings&rdquo; in the footer. Details in our{' '}
               <a
                 href="/privacy-policy#analytics"
                 className="font-semibold text-amberInk underline underline-offset-2 hover:text-ink"

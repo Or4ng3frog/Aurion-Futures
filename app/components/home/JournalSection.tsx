@@ -3,7 +3,7 @@ import { socials } from '../../lib/home-content';
 import { posts } from '../../lib/posts';
 import { postCover } from '../../lib/media';
 
-/* Homepage teaser for the Journal — reads the real, published posts from
+/* Homepage teaser for the Journal: reads the real, published posts from
    app/lib/posts.ts (newest first), so it can never promise content that
    does not exist yet. */
 export default function JournalSection() {
@@ -14,9 +14,9 @@ export default function JournalSection() {
       <div className="mx-auto max-w-6xl px-5 py-20 lg:px-8 lg:py-24">
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <div className="max-w-2xl">
-            <p className="kicker text-amberInk">04 — The journal</p>
+            <p className="kicker text-amberInk">Journal</p>
             <h2 className="mt-4 font-display text-5xl font-medium leading-[1.02] tracking-[-0.03em] text-ink">
-              Honest breakdowns, <em className="font-normal text-amberInk">from real use.</em>
+              Guides and comparisons
             </h2>
           </div>
           <a href="/blog" className="shrink-0 text-sm font-semibold text-ink">

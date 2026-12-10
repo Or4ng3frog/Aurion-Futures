@@ -121,6 +121,7 @@ export default async function ToolPage({ params }: PageProps) {
                 <StarRow rating={tool.rating} />
                 <span className="font-bold text-ink">{tool.rating.toFixed(1)}</span>
                 <span className="text-ink3">/ 5</span>
+                <a href="/#how-we-rate" className="ml-1 text-ink3 underline underline-offset-2 hover:text-ink">How we rate</a>
               </span>
               <span className="text-line" aria-hidden>|</span>
               <span className="font-semibold text-ink2">{tool.pricingFrom}</span>
@@ -137,7 +138,7 @@ export default async function ToolPage({ params }: PageProps) {
               <Arrow className="h-4 w-4" />
             </a>
             <p className="mt-3 text-xs leading-relaxed text-ink3">
-              Affiliate link — we may earn a commission at no cost to you.
+              Affiliate link. We may earn a commission at no cost to you.
             </p>
           </aside>
         </header>
@@ -179,7 +180,7 @@ export default async function ToolPage({ params }: PageProps) {
             <h2 className="font-display text-4xl font-medium tracking-tight text-ink">The full review</h2>
             <div className="mt-6 space-y-6">
               {tool.review.map((para, i) => (
-                <p key={i} className={`text-[1.1rem] leading-8 text-ink2 ${i === 0 ? 'first-letter:float-left first-letter:mr-2 first-letter:font-display first-letter:text-[3.6rem] first-letter:leading-[0.9] first-letter:text-ink' : ''}`}>
+                <p key={i} className="text-[1.1rem] leading-8 text-ink2">
                   {para}
                 </p>
               ))}

@@ -12,6 +12,8 @@ Built to convert cold traffic from YouTube, TikTok and Instagram.
   `public/images/` and mapped in `app/lib/media.ts` (one cover per tool and per post).
 - Every page uses `app/components/Shell.tsx` (disclosure bar, header, ink footer).
 - Cookie banner (`app/components/ConsentManager.tsx`): GA4 only loads after consent.
+- Share images: one template (`app/lib/og.tsx`) renders the OG/Twitter image for the
+  homepage, every tool review and every article at build time (photo crops in `app/og-assets/`).
 
 ## Start
 ```bash

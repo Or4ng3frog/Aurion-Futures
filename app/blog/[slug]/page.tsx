@@ -26,14 +26,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       url,
       title: post.title,
       description: post.description,
-      publishedTime: post.date,
-      images: ['/opengraph-image']
+      publishedTime: post.date
     },
     twitter: {
       card: 'summary_large_image',
       title: post.title,
-      description: post.description,
-      images: ['/opengraph-image']
+      description: post.description
     }
   };
 }

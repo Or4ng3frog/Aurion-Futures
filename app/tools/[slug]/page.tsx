@@ -18,7 +18,6 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!tool) return { title: 'Tool not found' };
   const title = `${tool.name} Review (${tool.rating.toFixed(1)}/5)`;
   const url = `/tools/${tool.slug}`;
-  const ogImage = `/og/tools/${tool.slug}.png`;
   return {
     title,
     description: tool.verdict,
@@ -27,14 +26,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       type: 'article',
       url,
       title: `${tool.name} Review — Aurion Future`,
-      description: tool.verdict,
-      images: [{ url: ogImage, width: 1200, height: 630, alt: `${tool.name} review` }]
+      description: tool.verdict
     },
     twitter: {
       card: 'summary_large_image',
       title: `${tool.name} Review — Aurion Future`,
-      description: tool.verdict,
-      images: [ogImage]
+      description: tool.verdict
     }
   };
 }

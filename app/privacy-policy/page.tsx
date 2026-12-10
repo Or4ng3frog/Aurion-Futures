@@ -12,7 +12,7 @@ export default function PrivacyPolicyPage() {
     <LegalPage
       title="Privacy Policy"
       intro="We take the protection of your personal data seriously. This policy explains what data we process, why, and the rights you have under the General Data Protection Regulation (GDPR)."
-      lastUpdated="May 2026"
+      lastUpdated="December 2026"
     >
       <h2>1. Controller</h2>
       <p>
@@ -33,15 +33,24 @@ export default function PrivacyPolicyPage() {
 
       <h2>3. Hosting</h2>
       <p>
-        This website is hosted by an external service provider (the &ldquo;host&rdquo;).
-        Personal data collected on this website is stored on the host&rsquo;s servers. This may
-        include IP addresses, contact requests, meta and communication data, and other data
-        generated through the operation of a website. The host is used for the purpose of
-        fulfilling our contractual obligations toward our potential and existing visitors
-        (Art. 6 (1)(b) GDPR) and in the interest of a secure, fast and efficient provision of
-        our online offering by a professional provider (Art. 6 (1)(f) GDPR). Our host will
-        only process your data to the extent necessary to fulfil its performance obligations
-        and will follow our instructions with respect to such data.
+        This website is hosted by Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723,
+        USA (&ldquo;Vercel&rdquo;). When you visit the website, Vercel processes the data
+        required to deliver it &mdash; in particular IP addresses, request metadata and the
+        server log files listed below &mdash; on its servers and content delivery network.
+        Hosting is based on our legitimate interest in a secure, fast and efficient provision
+        of our online offering by a professional provider (Art. 6 (1)(f) GDPR) and, where
+        applicable, on Art. 6 (1)(b) GDPR. We have concluded a data processing agreement with
+        Vercel in accordance with Art. 28 GDPR.
+      </p>
+      <p>
+        Data may be transferred to the USA. Vercel Inc. is certified under the EU&ndash;US Data
+        Privacy Framework, which the European Commission has recognised as providing an
+        adequate level of protection (Art. 45 GDPR); in addition, Standard Contractual Clauses
+        apply. Further information:{' '}
+        <a href="https://vercel.com/legal/privacy-notice" target="_blank" rel="noopener noreferrer">
+          vercel.com/legal/privacy-notice
+        </a>
+        .
       </p>
 
       <h2>4. Server Log Files</h2>
@@ -97,7 +106,31 @@ export default function PrivacyPolicyPage() {
         future. You can also configure your browser to refuse cookies.
       </p>
 
-      <h2>8. Your Rights</h2>
+      <h2 id="analytics">8. Web Analytics (Google Analytics 4)</h2>
+      <p>
+        With your consent, this website uses Google Analytics 4, a web analytics service
+        provided by Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland
+        (&ldquo;Google&rdquo;). Google Analytics uses cookies and similar technologies to
+        analyse how visitors use the website (e.g. pages viewed, time on page, approximate
+        location, device and browser information). IP addresses are truncated within the EU
+        before any storage. The information generated may be transferred to and processed on
+        servers of Google LLC in the USA; Google LLC is certified under the EU&ndash;US Data
+        Privacy Framework, and Standard Contractual Clauses apply as an additional safeguard.
+      </p>
+      <p>
+        Google Analytics is <strong>only loaded after you click &ldquo;Accept&rdquo;</strong>{' '}
+        in our cookie banner. The legal basis is your consent (Art. 6 (1)(a) GDPR and
+        &sect; 25 (1) TDDDG). You can withdraw your consent at any time with effect for the
+        future via the &ldquo;Cookie settings&rdquo; link in the footer; analytics cookies
+        are then deleted. Google Analytics data is retained for 14 months. Further
+        information:{' '}
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+          policies.google.com/privacy
+        </a>
+        .
+      </p>
+
+      <h2>9. Your Rights</h2>
       <p>You have the following rights regarding your personal data:</p>
       <ul>
         <li>Right of access (Art. 15 GDPR)</li>
@@ -115,14 +148,14 @@ export default function PrivacyPolicyPage() {
         State of your residence, place of work or place of the alleged infringement.
       </p>
 
-      <h2>9. Data Security</h2>
+      <h2>10. Data Security</h2>
       <p>
         This site uses SSL/TLS encryption for security reasons and to protect the transmission
         of confidential content. You can recognise an encrypted connection by the
         &ldquo;https://&rdquo; prefix in the address bar of your browser.
       </p>
 
-      <h2>10. Changes to this Policy</h2>
+      <h2>11. Changes to this Policy</h2>
       <p>
         We reserve the right to amend this privacy policy so that it always complies with
         current legal requirements or to reflect changes to our services. The current version

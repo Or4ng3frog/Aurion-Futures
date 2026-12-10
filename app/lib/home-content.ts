@@ -1,6 +1,6 @@
 /* ==========================================================================
    AURION FUTURE — homepage content model.
-   Structural copy for the dark "AI Stack Command Center" homepage.
+   Structural copy for the editorial homepage.
    Tool data itself still lives in app/lib/tools.ts — these arrays only
    reference tools by slug so there is a single source of truth.
    ========================================================================== */
@@ -12,24 +12,7 @@ export const nav = [
   { label: 'Contact', href: '/contact' }
 ];
 
-export const heroMetrics = [
-  { value: '7', label: 'Curated tools' },
-  { value: '6', label: 'Workflow stages' },
-  { value: 'Weekly', label: 'New breakdowns' },
-  { value: '100%', label: 'Affiliate-disclosed' }
-];
-
-/* The six command-center workflow nodes shown in the hero visual. */
-export const stackNodes = [
-  { key: 'idea', label: 'Idea', accent: 'iris' as const },
-  { key: 'script', label: 'Script', accent: 'iris' as const },
-  { key: 'voice', label: 'Voice', accent: 'gold' as const },
-  { key: 'video', label: 'Video', accent: 'gold' as const },
-  { key: 'landing', label: 'Landing Page', accent: 'glow' as const },
-  { key: 'automation', label: 'Automation', accent: 'glow' as const }
-];
-
-/* Trust strip — references the same tools by slug (logos via lib/tools logoFor). */
+/* Trust strip — references the same tools by slug (logos via components/ToolLogo). */
 export const trustLogos = [
   'synthesia',
   'elevenlabs',
@@ -40,7 +23,7 @@ export const trustLogos = [
   'make'
 ];
 
-/* "From idea to launch — one stack." Each stage maps to recommended tool slugs. */
+/* Workflow: each stage maps to the recommended tool slugs. */
 export type WorkflowStep = {
   step: string;
   title: string;
@@ -54,88 +37,68 @@ export const workflow: WorkflowStep[] = [
     step: '01',
     title: 'Research',
     icon: 'Lightbulb',
-    body: 'Pressure-test the idea and shape an angle worth shipping before a single asset is made.',
+    body: 'Check the idea against what already exists and find the angle before you produce anything.',
     toolSlugs: ['writesonic']
   },
   {
     step: '02',
     title: 'Script',
     icon: 'PenLine',
-    body: 'Turn the angle into a tight, on-brand script and supporting copy in minutes, not hours.',
+    body: 'Write the script and the supporting copy: captions, descriptions, page text.',
     toolSlugs: ['writesonic']
   },
   {
     step: '03',
     title: 'Voice',
     icon: 'Mic',
-    body: 'Generate narration that breathes and pauses like a person — no booth, no recording day.',
+    body: 'Generate the narration from the script, or clone your own voice once and reuse it.',
     toolSlugs: ['elevenlabs']
   },
   {
     step: '04',
     title: 'Video',
     icon: 'Video',
-    body: 'Render a presenter video and cut it into a week of caption-ready clips automatically.',
+    body: 'Render a presenter video, then cut it into short captioned clips for each platform.',
     toolSlugs: ['synthesia', 'pictory']
   },
   {
     step: '05',
     title: 'Landing Page',
     icon: 'Layout',
-    body: 'Ship a premium, conversion-ready page the same day — designed, not templated.',
+    body: 'Build the landing page and the ad creatives that send traffic to it.',
     toolSlugs: ['framer', 'adcreative']
   },
   {
     step: '06',
     title: 'Automation',
     icon: 'Workflow',
-    body: 'Wire the stack together so publishing, syncing and follow-up run themselves.',
+    body: 'Connect the tools so publishing, syncing and follow-up emails run without manual steps.',
     toolSlugs: ['make']
   }
 ];
 
-/* "How we pick" — upgraded principles. */
+/* "How we pick" — the three selection rules. */
 export const principles = [
   {
-    kicker: '01',
-    icon: 'Target' as const,
-    title: 'Tested, not theorised',
-    body: 'Nothing reaches this page until it has earned a place in our own daily workflow. If we have not shipped with it, it is not here.'
+    title: 'We use it ourselves',
+    body: 'A tool only goes on this list after we have used it in our own projects. If we have not shipped something with it, it is not here.'
   },
   {
-    kicker: '02',
-    icon: 'Activity' as const,
-    title: 'Signal over hype',
-    body: 'We name the trade-offs out loud. If a tool only fits a narrow use case, we tell you exactly which one — and where it falls down.'
+    title: 'We say what it is bad at',
+    body: 'Every review has a "Watch out" section. If a tool only fits a narrow use case, we name that use case.'
   },
   {
-    kicker: '03',
-    icon: 'Rocket' as const,
-    title: 'Built for momentum',
-    body: 'Every pick is chosen to help creators, traders and founders ship faster — this week, not someday. Velocity is the whole point.'
+    title: 'Built for small teams',
+    body: 'We pick tools that let a creator or a small founding team publish more with less effort: video, voice, copy, ads, a website and the automation between them.'
   }
 ];
 
-/* Journal teaser — upcoming breakdowns. */
-export const journal = [
-  {
-    tag: 'Video',
-    readTime: '8 min',
-    title: '7 AI tools that replaced my whole content team',
-    blurb: 'The exact stack behind a faceless channel — and the three we dropped.'
-  },
-  {
-    tag: 'Automation',
-    readTime: '6 min',
-    title: 'I let AI run my automations for 30 days',
-    blurb: 'What broke, what saved hours, and the guardrails that actually mattered.'
-  },
-  {
-    tag: 'Voice',
-    readTime: '5 min',
-    title: 'The only voice tool that actually sounds human',
-    blurb: 'A blind test across five generators — and why one wins every time.'
-  }
+/* "How we rate" — what the 1–5 score on each review is based on. */
+export const ratingCriteria = [
+  { title: 'Output quality', body: 'Would we publish the result with light edits, or does it need heavy rework?' },
+  { title: 'Time saved', body: 'How much faster is the job compared with doing it without the tool?' },
+  { title: 'Value for money', body: 'What the paid plan costs against what you actually get from it.' },
+  { title: 'Learning curve', body: 'How long it takes to get from sign-up to a first usable result.' }
 ];
 
 export const socials = [

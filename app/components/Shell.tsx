@@ -1,20 +1,19 @@
 /* ==========================================================================
-   AURION FUTURE — shared dark page shell.
-   Wraps every subpage (legal, contact, journal, tool reviews) in the same
-   premium "command center" frame the homepage uses: dark radial field,
-   sticky header, and footer. Keeps the whole product visually consistent.
+   AURION FUTURE — shared editorial page shell.
+   Wraps every page (home, reviews, journal, legal, contact) in the same
+   paper frame: disclosure bar + masthead header, content, ink footer.
    ========================================================================== */
-import SiteBackground from './home/SiteBackground';
 import SiteHeader from './home/SiteHeader';
 import SiteFooter from './home/SiteFooter';
 
 export default function Shell({ children }: { children: React.ReactNode }) {
   return (
-    <main className="aurion-dark relative isolate flex min-h-screen flex-col overflow-x-clip bg-night text-slate-200 antialiased">
-      <SiteBackground />
+    <div className="paper-grain flex min-h-screen flex-col overflow-x-clip bg-paper text-ink antialiased">
       <SiteHeader />
-      <div className="flex-1">{children}</div>
+      <main id="main" className="flex-1">
+        {children}
+      </main>
       <SiteFooter />
-    </main>
+    </div>
   );
 }

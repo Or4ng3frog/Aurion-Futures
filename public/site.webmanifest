@@ -4,8 +4,8 @@
   "description": "Curated AI Tools, Tested & Recommended",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#070A14",
-  "theme_color": "#070A14",
+  "background_color": "#F4EFE6",
+  "theme_color": "#F4EFE6",
   "icons": [
     { "src": "/icon.svg", "type": "image/svg+xml", "sizes": "any", "purpose": "any maskable" },
     { "src": "/apple-icon", "type": "image/png", "sizes": "180x180" }

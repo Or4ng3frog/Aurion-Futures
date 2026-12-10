@@ -4,10 +4,16 @@ A premium, editorial Next.js 14 landing page for marketing AI tools as an affili
 Built to convert cold traffic from YouTube, TikTok and Instagram.
 
 ## Design
-- Warm editorial "curator's desk" aesthetic — paper + ink, single burnt-amber accent.
-- Fonts: Fraunces (display serif) + Manrope (body), self-hosted via `@fontsource`
-  (no runtime Google Fonts dependency — faster & GDPR-friendlier).
-- Light theme across the homepage, tool reviews and all legal pages. English throughout.
+- Editorial "independent review magazine" look — paper `#F4EFE6`, ink `#1A1714`, one burnt-amber
+  accent (`amber` for large/decorative, `amberInk` `#9A4416` for text — WCAG AA on paper),
+  deep forest green for contrast bands, ink footer.
+- Fonts: Fraunces (display serif) + Manrope (body), self-hosted via `@fontsource`.
+- Imagery: editorial still lifes generated with Higgsfield, self-hosted as WebP in
+  `public/images/` and mapped in `app/lib/media.ts` (one cover per tool and per post).
+- Every page uses `app/components/Shell.tsx` (disclosure bar, header, ink footer).
+- Cookie banner (`app/components/ConsentManager.tsx`): GA4 only loads after consent.
+- Share images: one template (`app/lib/og.tsx`) renders the OG/Twitter image for the
+  homepage, every tool review and every article at build time (photo crops in `app/og-assets/`).
 
 ## Start
 ```bash
@@ -35,9 +41,13 @@ fill it in — the card, filter pills, logo strip and a new `/tools/<slug>` page
 automatically.
 
 ### Brand logos
-Logos load automatically from each tool's `domain` via Google's favicon service —
-no image files to manage. (In an offline preview they show as placeholders; in a real
-browser they render the actual brand logos.)
+Self-hosted, no third-party requests: single-colour 24×24 SVG paths in `app/lib/tool-logos.ts`
+(ElevenLabs, Framer, Make from Simple Icons, CC0). Tools without an entry show their name only —
+add a path from the vendor's press kit to give them a mark.
+
+### Cover images
+New tool or post? Add `public/images/<slug>.webp` (3:2, ~1600px wide) and an alt text in
+`app/lib/media.ts`.
 
 ## Pages
 - `/`                      homepage (hero, shortlist, principles, social CTA)
@@ -74,9 +84,9 @@ is unused. Safe to delete for a leaner repo.
 - **robots.txt**: generated at `/robots.txt` (app/robots.ts), references the sitemap.
 - **Structured data**: each tool page emits Review JSON-LD for rich search results.
 - **Open Graph images**:
-  - Default: generated at `/opengraph-image` (and `/twitter-image`) by `app/opengraph-image.tsx`
-    via `next/og` — a branded dark card built from the live brand mark (no committed PNG).
-  - Per tool: `public/og/tools/<slug>.png` — branded card with rating + price.
+  - Default: `/opengraph-image` (and `/twitter-image`) via `app/opengraph-image.tsx`.
+  - Per tool / per article: `app/tools/[slug]/opengraph-image.tsx`, `app/blog/[slug]/opengraph-image.tsx`.
+  - All use the editorial template in `app/lib/og.tsx` (photo crops in `app/og-assets/`).
 - **Brand mark & favicon** (premium AI-OS monogram: bold "A" + orbit swoosh + AI node):
   - Single source: `app/lib/brand-mark.ts` (`brandMarkSvg()`); on-page lockup in
     `app/components/Logo.tsx` (`<BrandMark>` / `<Logo>`).

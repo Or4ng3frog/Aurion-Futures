@@ -1,103 +1,90 @@
-'use client';
+import Image from 'next/image';
+import { ArrowUpRight, Star } from 'lucide-react';
+import { affiliateLink, type Tool } from '../../lib/tools';
+import { toolCover } from '../../lib/media';
+import ToolLogo from '../ToolLogo';
 
-import { motion } from 'framer-motion';
-import { Star, ArrowUpRight, Target, Zap, Eye } from 'lucide-react';
-import { logoFor, affiliateLink, type Tool } from '../../lib/tools';
+export default function ToolCard({ tool, featured = false }: { tool: Tool; featured?: boolean }) {
+  const cover = toolCover(tool.slug);
 
-export default function ToolCard({ tool }: { tool: Tool }) {
   return (
-    <motion.article
-      variants={{
-        hidden: { opacity: 0, y: 22 },
-        show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.21, 0.65, 0.27, 1] } }
-      }}
-      whileHover={{ y: -6 }}
-      className="glass border-glow group relative flex h-full flex-col rounded-2xl p-6 shadow-glass transition-shadow duration-300 hover:shadow-glass-lift"
+    <article
+      className={[
+        'group relative flex h-full flex-col border-t-2 border-ink bg-cream',
+        featured ? 'lg:col-span-2' : ''
+      ].join(' ')}
     >
-      {tool.tag && (
-        <span className="absolute right-5 top-5 rounded-full border border-gold/30 bg-gold/10 px-2.5 py-1 text-[0.62rem] font-bold uppercase tracking-wider text-gold">
-          {tool.tag}
-        </span>
-      )}
+      <a href={`/tools/${tool.slug}`} className="img-zoom relative block overflow-hidden bg-paper2" tabIndex={-1} aria-hidden>
+        <Image
+          src={cover.src}
+          width={cover.width}
+          height={cover.height}
+          alt=""
+          sizes={featured ? '(min-width: 1024px) 560px, 100vw' : '(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw'}
+          className={`aspect-[3/2] h-auto w-full object-cover ${featured ? 'lg:aspect-[2/1]' : ''}`}
+        />
+        {tool.tag && (
+          <span className="absolute left-4 top-4 bg-ink px-2.5 py-1 text-[0.65rem] font-bold uppercase tracking-[0.14em] text-paper">
+            {tool.tag}
+          </span>
+        )}
+      </a>
 
-      {/* header */}
-      <div className="flex items-center gap-3.5">
-        <div className="grid h-12 w-12 shrink-0 place-items-center rounded-xl border border-white/10 bg-white/[0.04]">
-          <img src={logoFor(tool.domain)} alt={`${tool.name} logo`} loading="lazy" className="h-7 w-7 rounded" />
+      <div className={`flex flex-1 flex-col p-6 ${featured ? 'lg:grid lg:grid-cols-2 lg:gap-x-10 lg:p-8' : ''}`}>
+        <div className="flex flex-col">
+        <div className="flex items-center justify-between gap-3 text-xs font-semibold uppercase tracking-[0.14em] text-ink3">
+          <span>{tool.category}</span>
+          <span className="inline-flex items-center gap-1 normal-case tracking-normal text-ink">
+            <Star className="h-3.5 w-3.5 fill-amber text-amber" aria-hidden />
+            <span className="font-bold">{tool.rating.toFixed(1)}</span>
+            <span className="text-ink3">/ 5</span>
+          </span>
         </div>
-        <div className="min-w-0">
-          <h3 className="font-display text-xl font-semibold tracking-tight text-slate-50">{tool.name}</h3>
-          <p className="truncate text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-slate-400">
-            {tool.category} · {tool.domain}
-          </p>
+
+        <h3 className="mt-3 flex items-center gap-2.5 font-display text-2xl font-semibold tracking-tight text-ink">
+          <ToolLogo slug={tool.slug} name={tool.name} className="h-5 w-5" />
+          <a href={`/tools/${tool.slug}`} className="link-draw">
+            {tool.name}
+          </a>
+        </h3>
+        <p className={`mt-2 leading-7 text-ink2 ${featured ? 'text-lg' : ''}`}>{tool.blurb}</p>
+        </div>
+
+        <div className="flex flex-1 flex-col">
+        <dl className={`mt-5 flex-1 divide-y divide-line border-y border-line text-sm ${featured ? 'lg:mt-0' : ''}`}>
+          <Signal label="Best for" value={tool.bestFor} className="hidden sm:grid" />
+          <Signal label="Why we use it" value={tool.whyWeUse} accent />
+          <Signal label="Watch out" value={tool.watchOut} />
+        </dl>
+
+        <div className="mt-5 flex items-center justify-between gap-3">
+          <a href={`/tools/${tool.slug}`} className="text-sm font-semibold text-ink">
+            <span className="link-draw">Read the review</span> →
+          </a>
+          <a
+            href={affiliateLink(tool)}
+            target="_blank"
+            rel="sponsored noopener noreferrer"
+            className="inline-flex items-center gap-1.5 rounded-full border border-ink px-4 py-2 text-sm font-semibold text-ink transition hover:bg-ink hover:text-paper"
+          >
+            Visit <span className="sr-only">{tool.name}</span>
+            <ArrowUpRight className="h-4 w-4" aria-hidden />
+          </a>
+        </div>
+        <p className="mt-2 text-right text-[0.7rem] text-ink3">{tool.pricingFrom} · affiliate link</p>
         </div>
       </div>
-
-      {/* rating + price */}
-      <div className="mt-4 flex items-center justify-between">
-        <span className="inline-flex items-center gap-1.5">
-          <Star className="h-4 w-4 fill-gold text-gold" />
-          <span className="text-sm font-bold text-slate-50">{tool.rating.toFixed(1)}</span>
-          <span className="text-xs text-slate-400">/ 5</span>
-        </span>
-        <span className="rounded-full border border-white/10 bg-white/[0.03] px-2.5 py-1 text-xs font-semibold text-slate-200">
-          {tool.pricingFrom}
-        </span>
-      </div>
-
-      <p className="mt-4 text-[0.95rem] leading-7 text-slate-400">{tool.blurb}</p>
-
-      {/* honest signals — grows so every card's CTA row lines up */}
-      <dl className="mt-5 flex-1 space-y-3 border-t border-white/10 pt-5 text-sm">
-        <Signal icon={<Target className="h-3.5 w-3.5" />} label="Best for" tone="muted" value={tool.bestFor} />
-        <Signal icon={<Zap className="h-3.5 w-3.5" />} label="Why we use it" tone="gold" value={tool.whyWeUse} />
-        <Signal icon={<Eye className="h-3.5 w-3.5" />} label="Watch out" tone="muted" value={tool.watchOut} />
-      </dl>
-
-      {/* actions — pinned to the bottom edge on every card */}
-      <div className="mt-6 flex items-center gap-3 border-t border-white/10 pt-5">
-        <a
-          href={`/tools/${tool.slug}`}
-          className="flex-1 rounded-full border border-white/12 bg-white/[0.03] px-4 py-2.5 text-center text-sm font-semibold text-slate-200 transition hover:border-white/25 hover:bg-white/[0.06]"
-        >
-          Read review
-        </a>
-        <a
-          href={affiliateLink(tool)}
-          target="_blank"
-          rel="sponsored noopener noreferrer"
-          aria-label={`Visit ${tool.name}`}
-          className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-gold-sheen text-night shadow-glow-gold transition hover:brightness-110"
-        >
-          <ArrowUpRight className="h-4 w-4" />
-        </a>
-      </div>
-    </motion.article>
+    </article>
   );
 }
 
-function Signal({
-  icon,
-  label,
-  value,
-  tone
-}: {
-  icon: React.ReactNode;
-  label: string;
-  value: string;
-  tone: 'gold' | 'muted';
-}) {
+function Signal({ label, value, accent = false, className = 'grid' }: { label: string; value: string; accent?: boolean; className?: string }) {
   return (
-    <div>
-      <dt
-        className={`flex items-center gap-1.5 text-[0.64rem] font-bold uppercase tracking-[0.14em] ${
-          tone === 'gold' ? 'text-gold' : 'text-slate-500'
-        }`}
-      >
-        {icon}
+    <div className={`${className} grid-cols-[6.5rem_1fr] gap-3 py-3`}>
+      <dt className={`pt-0.5 text-[0.68rem] font-bold uppercase tracking-[0.12em] ${accent ? 'text-amberInk' : 'text-ink3'}`}>
         {label}
       </dt>
-      <dd className="mt-1 leading-6 text-slate-300">{value}</dd>
+      <dd className="leading-6 text-ink2">{value}</dd>
     </div>
   );
 }

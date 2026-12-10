@@ -1,53 +1,40 @@
-'use client';
-
-import { Target, Activity, Rocket, type LucideIcon } from 'lucide-react';
-import { principles } from '../../lib/home-content';
-import { Reveal, StaggerGroup, StaggerItem } from './motion';
-
-const icons: Record<string, LucideIcon> = { Target, Activity, Rocket };
+import { principles, ratingCriteria } from '../../lib/home-content';
 
 export default function HowWePick() {
   return (
-    <section id="how-we-pick" className="mx-auto max-w-6xl scroll-mt-24 px-5 py-20 lg:px-8 lg:py-28">
-      <div className="grid gap-12 md:grid-cols-[.8fr_1.2fr] md:items-start">
-        <Reveal>
-          <div className="md:sticky md:top-28">
-            <p className="eyebrow text-xs font-semibold uppercase tracking-[0.28em] text-gold">How we pick</p>
-            <h2 className="mt-3 font-display text-4xl font-semibold leading-tight tracking-tight text-slate-50 md:text-5xl">
-              Three rules,
-              <br />
-              <span className="text-gradient-gold">zero exceptions.</span>
-            </h2>
-            <p className="mt-5 max-w-sm leading-8 text-slate-400">
-              We would rather recommend six tools we trust than sixty we do not. This is
-              an opinionated stack, not a directory — and that is the whole point.
+    <section id="how-we-pick" className="scroll-mt-20 bg-forest text-[#D9D2C4]">
+      <div className="mx-auto max-w-6xl px-5 py-20 lg:px-8 lg:py-24">
+        <p className="kicker text-[#E0A673]">How we pick</p>
+        <h2 className="mt-4 max-w-2xl font-display text-4xl font-medium leading-[1.08] tracking-[-0.025em] text-cream md:text-5xl">
+          How a tool gets on this list
+        </h2>
+
+        <ul className="mt-12 grid gap-10 md:grid-cols-3 md:gap-8">
+          {principles.map((p) => (
+            <li key={p.title} className="border-t border-white/25 pt-6">
+              <h3 className="font-display text-2xl font-semibold tracking-tight text-cream">{p.title}</h3>
+              <p className="mt-3 leading-7">{p.body}</p>
+            </li>
+          ))}
+        </ul>
+
+        <div id="how-we-rate" className="mt-20 grid scroll-mt-24 gap-8 lg:grid-cols-12">
+          <div className="lg:col-span-4">
+            <h3 className="font-display text-3xl font-medium tracking-tight text-cream">How we rate</h3>
+            <p className="mt-4 leading-7">
+              The score on each review (1 to 5) is our editorial judgement after using the tool in
+              real projects. It is not a lab benchmark. Four things go into it:
             </p>
           </div>
-        </Reveal>
-
-        <StaggerGroup className="grid gap-4">
-          {principles.map((p) => {
-            const Icon = icons[p.icon];
-            return (
-              <StaggerItem key={p.kicker}>
-                <div className="glass border-glow group flex items-start gap-5 rounded-2xl p-7 transition hover:bg-white/[0.05] md:p-8">
-                  <span className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl border border-gold/25 bg-gold/10 text-gold transition group-hover:shadow-glow-gold">
-                    <Icon className="h-6 w-6" />
-                  </span>
-                  <div>
-                    <div className="flex items-center gap-3">
-                      <span className="font-display text-sm font-semibold text-gold/70">{p.kicker}</span>
-                      <h3 className="font-display text-2xl font-semibold tracking-tight text-slate-50">
-                        {p.title}
-                      </h3>
-                    </div>
-                    <p className="mt-2 leading-7 text-slate-400">{p.body}</p>
-                  </div>
-                </div>
-              </StaggerItem>
-            );
-          })}
-        </StaggerGroup>
+          <dl className="grid gap-x-8 sm:grid-cols-2 lg:col-span-7 lg:col-start-6">
+            {ratingCriteria.map((c) => (
+              <div key={c.title} className="border-t border-white/25 py-5">
+                <dt className="font-semibold text-cream">{c.title}</dt>
+                <dd className="mt-1.5 leading-7">{c.body}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
       </div>
     </section>
   );

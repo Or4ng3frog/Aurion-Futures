@@ -1,52 +1,33 @@
-'use client';
-
-import { ArrowRight, Sparkles } from 'lucide-react';
-import { Reveal } from './motion';
+import { ArrowRight } from 'lucide-react';
+import { tools } from '../../lib/tools';
 
 export default function FinalCta() {
+  const pick = tools.find((t) => t.tag?.toLowerCase() === "editor's pick") ?? tools[0];
+
   return (
-    <section className="mx-auto max-w-6xl px-5 py-20 lg:px-8 lg:py-28">
-      <Reveal>
-        <div className="glass-strong border-glow relative overflow-hidden rounded-3xl px-6 py-14 text-center shadow-glass-lift sm:px-10 md:py-20">
-          {/* internal glow */}
-          <div aria-hidden className="pointer-events-none absolute inset-0">
-            <div className="absolute left-1/2 top-0 h-64 w-[40rem] -translate-x-1/2 rounded-full bg-gold/15 blur-3xl" />
-            <div className="aurion-grid absolute inset-0 opacity-40" />
-          </div>
-
-          <div className="relative">
-            <span className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-1.5 text-xs font-medium text-slate-200 backdrop-blur-md">
-              <Sparkles className="h-3.5 w-3.5 text-gold" />
-              Curated with intent
-            </span>
-
-            <h2 className="mx-auto mt-6 max-w-3xl font-display text-4xl font-semibold leading-[1.05] tracking-tight text-slate-50 md:text-6xl">
-              Build your AI stack with{' '}
-              <span className="text-gradient-gold">less noise.</span>
-            </h2>
-            <p className="mx-auto mt-5 max-w-xl text-lg leading-8 text-slate-400">
-              Skip the endless comparison tabs. Start from a shortlist that has already
-              been tested, debated and shipped with.
-            </p>
-
-            <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
-              <a
-                href="#stack"
-                className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-gold-sheen px-7 py-4 text-sm font-semibold text-night shadow-glow-gold transition hover:brightness-110"
-              >
-                Browse the Stack
-                <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
-              </a>
-              <a
-                href="/blog"
-                className="inline-flex items-center justify-center gap-2.5 rounded-full border border-white/12 bg-white/[0.03] px-7 py-4 text-sm font-semibold text-slate-200 backdrop-blur-md transition hover:border-white/25 hover:bg-white/[0.06]"
-              >
-                Follow the Journal
-              </a>
-            </div>
-          </div>
+    <section className="mx-auto max-w-6xl px-5 py-20 lg:px-8 lg:py-24">
+      <div className="grid gap-8 border-t-2 border-ink pt-10 lg:grid-cols-12 lg:items-end">
+        <div className="lg:col-span-7">
+          <h2 className="font-display text-4xl font-medium leading-[1.08] tracking-[-0.025em] text-ink md:text-5xl">
+            Not sure where to start?
+          </h2>
+          <p className="mt-4 max-w-xl text-lg leading-8 text-ink2">
+            Start with our editor&rsquo;s pick, {pick.name}. {pick.tagline}
+          </p>
         </div>
-      </Reveal>
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-3 lg:col-span-5 lg:justify-end">
+          <a
+            href={`/tools/${pick.slug}`}
+            className="group inline-flex items-center gap-2.5 rounded-full bg-ink px-7 py-4 text-sm font-semibold text-paper transition hover:bg-amberInk"
+          >
+            Read the {pick.name} review
+            <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
+          </a>
+          <a href="#stack" className="text-sm font-semibold text-ink">
+            <span className="link-draw">See all tools</span>
+          </a>
+        </div>
+      </div>
     </section>
   );
 }

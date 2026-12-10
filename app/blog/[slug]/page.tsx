@@ -5,6 +5,7 @@ import Shell from '../../components/Shell';
 import { posts, getPost } from '../../lib/posts';
 import { site } from '../../lib/site';
 import { postCover } from '../../lib/media';
+import NewsletterSignup from '../../components/NewsletterSignup';
 
 export function generateStaticParams() {
   return posts.map((p) => ({ slug: p.slug }));
@@ -128,6 +129,10 @@ export default async function ArticlePage({ params }: PageProps) {
             <a href="/affiliate-disclosure" className="font-semibold text-amberInk underline underline-offset-2 hover:text-ink">Affiliate Disclosure</a>
             {' '}or browse <a href="/#stack" className="font-semibold text-amberInk underline underline-offset-2 hover:text-ink">the full shortlist</a>.
           </aside>
+
+          <div className="mt-8">
+            <NewsletterSignup variant="inline" />
+          </div>
         </div>
 
         <section className="mx-auto max-w-6xl border-t border-ink px-5 py-14 lg:px-8">

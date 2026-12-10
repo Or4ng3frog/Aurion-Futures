@@ -130,7 +130,34 @@ export default function PrivacyPolicyPage() {
         .
       </p>
 
-      <h2>9. Your Rights</h2>
+      <h2 id="newsletter">9. Newsletter (Brevo)</h2>
+      <p>
+        If you subscribe to our newsletter, we process your email address to send it to you. We use
+        the double opt-in procedure: after signing up you receive an email asking you to confirm
+        your address, and you are only added to the mailing list after you click the confirmation
+        link. To be able to prove your consent, we store the time of your signup and confirmation
+        and the IP address used.
+      </p>
+      <p>
+        We send the newsletter with Brevo, a service of Brevo GmbH, K&ouml;penicker Str. 126,
+        10179 Berlin, Germany. Brevo processes the data on our behalf under a data processing
+        agreement (Art. 28 GDPR) on servers in the EU. Brevo also records whether a newsletter was
+        opened and which links were clicked, so that we can see which content is useful. This
+        statistic is linked to your email address.
+      </p>
+      <p>
+        The legal basis is your consent (Art. 6 (1)(a) GDPR). You can withdraw it at any time with
+        effect for the future via the unsubscribe link in every newsletter or by email to{' '}
+        <a href="mailto:info@aurionfuture.com">info@aurionfuture.com</a>. We then delete your
+        address from the mailing list; we may keep it on a blocklist to make sure you are not
+        contacted again. Further information:{' '}
+        <a href="https://www.brevo.com/de/legal/privacypolicy/" target="_blank" rel="noopener noreferrer">
+          brevo.com/de/legal/privacypolicy
+        </a>
+        .
+      </p>
+
+      <h2>10. Your Rights</h2>
       <p>You have the following rights regarding your personal data:</p>
       <ul>
         <li>Right of access (Art. 15 GDPR)</li>
@@ -148,14 +175,14 @@ export default function PrivacyPolicyPage() {
         State of your residence, place of work or place of the alleged infringement.
       </p>
 
-      <h2>10. Data Security</h2>
+      <h2>11. Data Security</h2>
       <p>
         This site uses SSL/TLS encryption for security reasons and to protect the transmission
         of confidential content. You can recognise an encrypted connection by the
         &ldquo;https://&rdquo; prefix in the address bar of your browser.
       </p>
 
-      <h2>11. Changes to this Policy</h2>
+      <h2>12. Changes to this Policy</h2>
       <p>
         We reserve the right to amend this privacy policy so that it always complies with
         current legal requirements or to reflect changes to our services. The current version

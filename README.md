@@ -84,9 +84,9 @@ is unused. Safe to delete for a leaner repo.
 - **robots.txt**: generated at `/robots.txt` (app/robots.ts), references the sitemap.
 - **Structured data**: each tool page emits Review JSON-LD for rich search results.
 - **Open Graph images**:
-  - Default: generated at `/opengraph-image` (and `/twitter-image`) by `app/opengraph-image.tsx`
-    via `next/og` — a branded dark card built from the live brand mark (no committed PNG).
-  - Per tool: `public/og/tools/<slug>.png` — branded card with rating + price.
+  - Default: `/opengraph-image` (and `/twitter-image`) via `app/opengraph-image.tsx`.
+  - Per tool / per article: `app/tools/[slug]/opengraph-image.tsx`, `app/blog/[slug]/opengraph-image.tsx`.
+  - All use the editorial template in `app/lib/og.tsx` (photo crops in `app/og-assets/`).
 - **Brand mark & favicon** (premium AI-OS monogram: bold "A" + orbit swoosh + AI node):
   - Single source: `app/lib/brand-mark.ts` (`brandMarkSvg()`); on-page lockup in
     `app/components/Logo.tsx` (`<BrandMark>` / `<Logo>`).

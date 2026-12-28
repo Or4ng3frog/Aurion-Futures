@@ -1,5 +1,6 @@
 import { renderOg, ogSize, ogContentType } from '../../lib/og';
 import { getTool, tools } from '../../lib/tools';
+import { toolCover } from '../../lib/media';
 
 export const size = ogSize;
 export const contentType = ogContentType;
@@ -16,11 +17,11 @@ export default async function ToolOgImage({ params }: { params: Promise<{ slug: 
     return renderOg({ kicker: 'Review', title: 'Aurion Future', image: 'hero' });
   }
   return renderOg({
-    kicker: `${tool.category} · Reviewed`,
+    kicker: `${tool.category} · ${tool.rating === null ? 'First look' : 'Reviewed'}`,
     title: tool.name,
     titleSize: tool.name.length > 11 ? 84 : 104,
     subtitle: tool.tagline,
-    note: `Rated ${tool.rating.toFixed(1)} / 5`,
-    image: tool.slug
+    note: tool.rating === null ? 'First look' : `Rated ${tool.rating.toFixed(1)} / 5`,
+    image: toolCover(tool.slug).og
   });
 }

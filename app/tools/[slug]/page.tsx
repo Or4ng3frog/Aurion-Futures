@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import Shell from '../../components/Shell';
-import { tools, getTool, affiliateLink } from '../../lib/tools';
+import { tools, getTool, affiliateLink, hasAffiliateLink } from '../../lib/tools';
 import ToolLogo from '../../components/ToolLogo';
 import { toolCover } from '../../lib/media';
 
@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { slug } = await params;
   const tool = getTool(slug);
   if (!tool) return { title: 'Tool not found' };
-  const title = `${tool.name} Review (${tool.rating.toFixed(1)}/5)`;
+  const title = tool.rating === null ? `${tool.name} First Look` : `${tool.name} Review (${tool.rating.toFixed(1)}/5)`;
   const url = `/tools/${tool.slug}`;
   return {
     title,
@@ -25,12 +25,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     openGraph: {
       type: 'article',
       url,
-      title: `${tool.name} Review — Aurion Future`,
+      title: `${title} — Aurion Future`,
       description: tool.verdict
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${tool.name} Review — Aurion Future`,
+      title: `${title} — Aurion Future`,
       description: tool.verdict
     }
   };
@@ -69,7 +69,14 @@ export default async function ToolPage({ params }: PageProps) {
 
   const related = tools.filter((t) => t.slug !== tool.slug).slice(0, 3);
 
-  const jsonLd = {
+  const jsonLd = tool.rating === null ? {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: tool.name,
+    url: tool.url,
+    applicationCategory: 'BusinessApplication',
+    description: tool.blurb
+  } : {
     '@context': 'https://schema.org',
     '@type': 'Review',
     itemReviewed: {
@@ -110,19 +117,23 @@ export default async function ToolPage({ params }: PageProps) {
         {/* header */}
         <header className="grid gap-10 border-b border-ink py-10 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
-            <p className="kicker text-amberInk">{tool.category} · Reviewed</p>
+            <p className="kicker text-amberInk">{tool.category} · {tool.rating === null ? 'First look' : 'Reviewed'}</p>
             <h1 className="mt-4 flex items-center gap-4 font-display text-6xl font-medium tracking-[-0.035em] text-ink md:text-7xl">
               <ToolLogo slug={tool.slug} name={tool.name} className="h-10 w-10 md:h-12 md:w-12" />
               {tool.name}
             </h1>
             <p className="mt-5 max-w-2xl font-display text-2xl italic leading-snug text-ink2">{tool.tagline}</p>
             <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
-              <span className="inline-flex items-center gap-2">
-                <StarRow rating={tool.rating} />
-                <span className="font-bold text-ink">{tool.rating.toFixed(1)}</span>
-                <span className="text-ink3">/ 5</span>
-                <a href="/#how-we-rate" className="ml-1 text-ink3 underline underline-offset-2 hover:text-ink">How we rate</a>
-              </span>
+              {tool.rating === null ? (
+                <span className="text-ink3">Not yet rated · Hands-on testing in progress</span>
+              ) : (
+                <span className="inline-flex items-center gap-2">
+                  <StarRow rating={tool.rating} />
+                  <span className="font-bold text-ink">{tool.rating.toFixed(1)}</span>
+                  <span className="text-ink3">/ 5</span>
+                  <a href="/#how-we-rate" className="ml-1 text-ink3 underline underline-offset-2 hover:text-ink">How we rate</a>
+                </span>
+              )}
               <span className="text-line" aria-hidden>|</span>
               <span className="font-semibold text-ink2">{tool.pricingFrom}</span>
               <span className="text-line" aria-hidden>|</span>
@@ -138,7 +149,7 @@ export default async function ToolPage({ params }: PageProps) {
               <Arrow className="h-4 w-4" />
             </a>
             <p className="mt-3 text-xs leading-relaxed text-ink3">
-              Affiliate link. We may earn a commission at no cost to you.
+              {hasAffiliateLink(tool) ? 'Affiliate link. We may earn a commission at no cost to you.' : 'Direct link to the official website.'}
             </p>
           </aside>
         </header>
@@ -177,7 +188,7 @@ export default async function ToolPage({ params }: PageProps) {
         {/* body */}
         <div className="grid gap-12 py-14 lg:grid-cols-12">
           <section className="lg:col-span-7">
-            <h2 className="font-display text-4xl font-medium tracking-tight text-ink">The full review</h2>
+            <h2 className="font-display text-4xl font-medium tracking-tight text-ink">{tool.rating === null ? 'Our first look' : 'The full review'}</h2>
             <div className="mt-6 space-y-6">
               {tool.review.map((para, i) => (
                 <p key={i} className="text-[1.1rem] leading-8 text-ink2">

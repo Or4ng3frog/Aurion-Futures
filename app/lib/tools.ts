@@ -23,7 +23,7 @@ export type Tool = {
   shortUrl?: string;        // <-- YOUR Short.io tracking link; used for clicks when set
   tagline: string;          // short headline used on the review page hero
   blurb: string;            // one-liner on the card + listing
-  rating: number;           // out of 5, one decimal
+  rating: number | null;    // out of 5; null = first look, not yet scored
   pricingFrom: string;      // short price hint, e.g. "from $30/mo"
   // The three honest signals shown on every card:
   bestFor: string;
@@ -313,6 +313,46 @@ export const tools: Tool[] = [
       'Notifications and internal alerts',
       'Data cleanup and routing'
     ]
+  },
+  {
+    slug: 'postiz',
+    name: 'Postiz',
+    domain: 'postiz.com',
+    category: 'Automation',
+    url: 'https://postiz.com/',
+    // Set shortUrl to https://go.aurionfuture.com/postiz only after the redirect
+    // points to the approved and tested affiliate link from the partner dashboard.
+    tagline: 'Plan and schedule social content from one calendar.',
+    blurb: 'A social publishing platform for creators and teams managing multiple channels.',
+    rating: null,
+    pricingFrom: 'from $29/mo · 7-day trial',
+    bestFor: 'Creators, agencies and small teams managing several social channels or brands.',
+    whyWeUse: 'We are integrating Postiz into our own multi-brand publishing workflow to evaluate centralised scheduling and API automation.',
+    watchOut: 'Check the plan limits and supported publishing options for each channel before connecting your accounts.',
+    tag: 'First look',
+    verdict: 'Postiz is a promising publishing layer for a creator toolstack: it brings scheduling, channel management and automation into one place. Our integration is in progress, so this is a first look rather than a scored hands-on review.',
+    pros: [
+      'Plan and schedule content using a shared calendar',
+      'Manage multiple social accounts in one place',
+      'Public API for connecting custom workflows',
+      'Managed cloud and open-source self-hosted options'
+    ],
+    cons: [
+      'Channel permissions and publishing capabilities vary',
+      'Check paid plan limits against your number of accounts',
+      'Self-hosting requires infrastructure and social network app maintenance'
+    ],
+    review: [
+      'The gap between making content and getting it published is easy to underestimate. Postiz is designed to manage that final step with a shared publishing calendar, channel-specific settings and social account connections.',
+      'For a multi-brand setup, the public API is especially interesting. It can connect publishing workflows to an existing content system instead of requiring a separate manual scheduling process for every channel. We are still evaluating that integration in our own setup.',
+      'There is a hosted version for teams that prefer managed infrastructure and an open-source option for those who want to self-host. Check current plan details, channel support and trial terms on the official site. We will update our editorial score once we have enough hands-on publishing experience.'
+    ],
+    useCases: [
+      'Scheduling content across social channels',
+      'Managing publishing for several brands',
+      'Connecting a custom automation workflow to social publishing',
+      'Planning organic content calendars'
+    ]
   }
 ];
 
@@ -321,7 +361,11 @@ export function getTool(slug: string) {
 }
 
 // The link users actually click: your go.aurionfuture.com tracking link if set, else the website.
+export function hasAffiliateLink(tool: Tool) {
+  return Boolean(tool.shortUrl?.startsWith('https://') || tool.shortUrl?.startsWith('http://'));
+}
+
 export function affiliateLink(tool: Tool) {
-  return tool.shortUrl && tool.shortUrl.startsWith('http') ? tool.shortUrl : tool.url;
+  return hasAffiliateLink(tool) ? tool.shortUrl! : tool.url;
 }
 

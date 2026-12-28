@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { ArrowUpRight, Star } from 'lucide-react';
-import { affiliateLink, type Tool } from '../../lib/tools';
+import { affiliateLink, hasAffiliateLink, type Tool } from '../../lib/tools';
 import { toolCover } from '../../lib/media';
 import ToolLogo from '../ToolLogo';
 
@@ -34,11 +34,15 @@ export default function ToolCard({ tool, featured = false }: { tool: Tool; featu
         <div className="flex flex-col">
         <div className="flex items-center justify-between gap-3 text-xs font-semibold uppercase tracking-[0.14em] text-ink3">
           <span>{tool.category}</span>
-          <span className="inline-flex items-center gap-1 normal-case tracking-normal text-ink">
-            <Star className="h-3.5 w-3.5 fill-amber text-amber" aria-hidden />
-            <span className="font-bold">{tool.rating.toFixed(1)}</span>
-            <span className="text-ink3">/ 5</span>
-          </span>
+          {tool.rating === null ? (
+            <span className="normal-case tracking-normal">Not yet rated</span>
+          ) : (
+            <span className="inline-flex items-center gap-1 normal-case tracking-normal text-ink">
+              <Star className="h-3.5 w-3.5 fill-amber text-amber" aria-hidden />
+              <span className="font-bold">{tool.rating.toFixed(1)}</span>
+              <span className="text-ink3">/ 5</span>
+            </span>
+          )}
         </div>
 
         <h3 className="mt-3 flex items-center gap-2.5 font-display text-2xl font-semibold tracking-tight text-ink">
@@ -59,7 +63,7 @@ export default function ToolCard({ tool, featured = false }: { tool: Tool; featu
 
         <div className="mt-5 flex items-center justify-between gap-3">
           <a href={`/tools/${tool.slug}`} className="text-sm font-semibold text-ink">
-            <span className="link-draw">Read the review</span> →
+            <span className="link-draw">{tool.rating === null ? 'Read our first look' : 'Read the review'}</span> →
           </a>
           <a
             href={affiliateLink(tool)}
@@ -71,7 +75,7 @@ export default function ToolCard({ tool, featured = false }: { tool: Tool; featu
             <ArrowUpRight className="h-4 w-4" aria-hidden />
           </a>
         </div>
-        <p className="mt-2 text-right text-[0.7rem] text-ink3">{tool.pricingFrom} · affiliate link</p>
+        <p className="mt-2 text-right text-[0.7rem] text-ink3">{tool.pricingFrom} · {hasAffiliateLink(tool) ? 'affiliate link' : 'official website'}</p>
         </div>
       </div>
     </article>

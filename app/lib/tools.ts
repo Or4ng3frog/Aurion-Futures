@@ -321,7 +321,7 @@ export const tools: Tool[] = [
     category: 'Automation',
     url: 'https://postiz.com/',
     // Partner link from the Postiz affiliate dashboard (redirects to postiz.com).
-    shortUrl: 'https://postiz.pro/dennis-klahn',
+    shortUrl: 'https://go.aurionfuture.com/postiz',
     tagline: 'Plan and schedule social content from one calendar.',
     blurb: 'One calendar for scheduling posts across all your channels and brands.',
     rating: 4.5,

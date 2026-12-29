@@ -320,37 +320,38 @@ export const tools: Tool[] = [
     domain: 'postiz.com',
     category: 'Automation',
     url: 'https://postiz.com/',
-    // Set shortUrl to https://go.aurionfuture.com/postiz only after the redirect
-    // points to the approved and tested affiliate link from the partner dashboard.
+    // Partner link from the Postiz affiliate dashboard (redirects to postiz.com).
+    shortUrl: 'https://postiz.pro/dennis-klahn',
     tagline: 'Plan and schedule social content from one calendar.',
-    blurb: 'A social publishing platform for creators and teams managing multiple channels.',
-    rating: null,
+    blurb: 'One calendar for scheduling posts across all your channels and brands.',
+    rating: 4.5,
     pricingFrom: 'from $29/mo · 7-day trial',
     bestFor: 'Creators, agencies and small teams managing several social channels or brands.',
-    whyWeUse: 'We are integrating Postiz into our own multi-brand publishing workflow to evaluate centralised scheduling and API automation.',
-    watchOut: 'Check the plan limits and supported publishing options for each channel before connecting your accounts.',
-    tag: 'First look',
-    verdict: 'Postiz is a promising publishing layer for a creator toolstack: it brings scheduling, channel management and automation into one place. Our integration is in progress, so this is a first look rather than a scored hands-on review.',
+    whyWeUse: 'It publishes our own posts for several brands. We approve them in our system and Postiz sends them out.',
+    watchOut: 'Connecting accounts takes patience. Instagram needs a professional account, and plans are limited by number of channels.',
+    verdict:
+      'Postiz takes care of the step most content plans fail at: actually publishing. Once the accounts are connected, posts for several brands run from one calendar. The setup is the hard part, not the daily use.',
     pros: [
-      'Plan and schedule content using a shared calendar',
-      'Manage multiple social accounts in one place',
-      'Public API for connecting custom workflows',
-      'Managed cloud and open-source self-hosted options'
+      'One calendar for several brands and channels',
+      'API included in every paid plan',
+      'Unlimited posts per month on every paid plan',
+      'Open source, so you can also host it yourself'
     ],
     cons: [
-      'Channel permissions and publishing capabilities vary',
-      'Check paid plan limits against your number of accounts',
-      'Self-hosting requires infrastructure and social network app maintenance'
+      'Every account has to be connected one by one',
+      'Plans are limited by number of channels, starting with 5',
+      'Some channels need extra settings before a post goes through'
     ],
     review: [
-      'The gap between making content and getting it published is easy to underestimate. Postiz is designed to manage that final step with a shared publishing calendar, channel-specific settings and social account connections.',
-      'For a multi-brand setup, the public API is especially interesting. It can connect publishing workflows to an existing content system instead of requiring a separate manual scheduling process for every channel. We are still evaluating that integration in our own setup.',
-      'There is a hosted version for teams that prefer managed infrastructure and an open-source option for those who want to self-host. Check current plan details, channel support and trial terms on the official site. We will update our editorial score once we have enough hands-on publishing experience.'
+      'Making content is one job. Posting it on time, on every channel, for every brand is another, and it is the one that slips first. We use Postiz for that second job. Our posts for Instagram, Facebook and LinkedIn go through it.',
+      'What won us over is the API. We write and approve posts in our own system and hand them to Postiz, which publishes them at the planned time. If you do not have a system like that, the calendar does the same job by hand.',
+      'The setup is the slow part. Every account is connected separately, Instagram has to be a professional account, and Facebook posts sent through the API needed a post type before they would go out. None of that comes back once it is done.',
+      'We started using it in December 2026, so this score reflects setup and our first published posts. We will change it if longer use changes our mind.'
     ],
     useCases: [
       'Scheduling content across social channels',
       'Managing publishing for several brands',
-      'Connecting a custom automation workflow to social publishing',
+      'Connecting your own workflow to social publishing',
       'Planning organic content calendars'
     ]
   }

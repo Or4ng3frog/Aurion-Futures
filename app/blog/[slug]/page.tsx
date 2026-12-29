@@ -6,6 +6,7 @@ import { posts, getPost } from '../../lib/posts';
 import { site } from '../../lib/site';
 import { postCover } from '../../lib/media';
 import NewsletterSignup from '../../components/NewsletterSignup';
+import { newsletterReady } from '../../lib/newsletter';
 
 export function generateStaticParams() {
   return posts.map((p) => ({ slug: p.slug }));
@@ -131,7 +132,7 @@ export default async function ArticlePage({ params }: PageProps) {
           </aside>
 
           <div className="mt-8">
-            <NewsletterSignup variant="inline" />
+            {newsletterReady && <NewsletterSignup variant="inline" />}
           </div>
         </div>
 

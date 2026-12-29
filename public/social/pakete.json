@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "project": "aurion",
+  "packages": [
+    {
+      "id": "daily-1",
+      "title": "Zwei Wochen täglich",
+      "url": "https://aurionfuture.com/social/taeglich/paket.json"
+    }
+  ]
+}

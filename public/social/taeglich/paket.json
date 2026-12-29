@@ -1,0 +1,483 @@
+{
+  "version": 1,
+  "id": "daily-1",
+  "project": "aurion",
+  "title": "Zwei Wochen täglich",
+  "language": "en",
+  "timezone": "Europe/Berlin",
+  "profile": {
+    "mode": "add",
+    "domain": "https://aurionfuture.com",
+    "category": "Affiliate",
+    "stage": "marketing",
+    "priority": 1,
+    "channels": [
+      "Instagram",
+      "Facebook",
+      "TikTok"
+    ],
+    "brand_voice": "English. Calm, honest, practical. Short sentences. Every recommendation names a weak point.",
+    "focus": "AI tools for creators and small teams. Reviews with a “Watch out”, simple workflows.",
+    "checklist": [
+      {
+        "label": "Instagram, Facebook-Seite und TikTok anlegen, Profilbild und Texte einsetzen",
+        "done": false
+      },
+      {
+        "label": "Kanäle in Postiz verbinden und in AION zuordnen",
+        "done": false
+      },
+      {
+        "label": "Partnerlink für Postiz eintragen, sobald er freigegeben ist",
+        "done": false
+      }
+    ]
+  },
+  "posts": [
+    {
+      "id": "faceless-workflow",
+      "topic": "Faceless video in five steps",
+      "format": "carousel",
+      "day": 0,
+      "time": "18:30",
+      "ai": true,
+      "media": [
+        {
+          "url": "https://aurionfuture.com/social/taeglich/faceless-workflow-1.jpg",
+          "type": "image",
+          "alt": "White half mask beside a camera. Text: A video without your face. Five steps, one person."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/faceless-workflow-2.jpg",
+          "type": "image",
+          "alt": "Text: Step 1. Start with the script."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/faceless-workflow-3.jpg",
+          "type": "image",
+          "alt": "Text: Step 2. Turn it into a voice."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/faceless-workflow-4.jpg",
+          "type": "image",
+          "alt": "Text: Step 3. Add pictures."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/faceless-workflow-5.jpg",
+          "type": "image",
+          "alt": "Text: Step 4. Cut it into clips."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/faceless-workflow-6.jpg",
+          "type": "image",
+          "alt": "Text: Step 5. Let publishing run."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/faceless-workflow-7.jpg",
+          "type": "image",
+          "alt": "Text: Begin with one to three."
+        }
+      ],
+      "copy": {
+        "Instagram": "Ad · affiliate links on aurionfuture.com\n\nYou can make videos without ever standing in front of a camera. It takes five steps, and you don’t need all of them on day one.\n\nScript, voice, pictures. That’s your first video. Clips and automation come later, when you publish more often.\n\nThe full workflow is on our site, with what each tool is bad at.\n\nWhich step do you get stuck on?\n\nImages created with AI.\n\n#aitools #facelesscontent #contentcreation #videoworkflow",
+        "Facebook": "Ad · affiliate links on aurionfuture.com\n\nYou can make videos without ever standing in front of a camera. It takes five steps, and you don’t need all of them on day one.\n\nScript, voice, pictures. That’s your first video. Clips and automation come later, when you publish more often.\n\nThe full workflow is on our site, with what each tool is bad at.\n\nWhich step do you get stuck on?\n\nMore: https://aurionfuture.com/blog/how-to-make-faceless-content-with-ai?utm_source=facebook&utm_medium=social&utm_campaign=daily&utm_content=faceless-workflow\n\nImages created with AI.\n\n#aitools #facelesscontent",
+        "TikTok": "Ad · affiliate links on aurionfuture.com\n\nYou can make videos without ever standing in front of a camera. It takes five steps, and you don’t need all of them on day one.\n\nScript, voice, pictures. That’s your first video. Clips and automation come later, when you publish more often.\n\nThe full workflow is on our site, with what each tool is bad at.\n\nWhich step do you get stuck on?\n\nImages created with AI.\n\n#aitools #facelesscontent #contentcreation #videoworkflow"
+      }
+    },
+    {
+      "id": "slowest-job",
+      "topic": "Which job slows you down?",
+      "format": "image",
+      "day": 1,
+      "time": "18:30",
+      "ai": false,
+      "media": [
+        {
+          "url": "https://aurionfuture.com/social/taeglich/slowest-job.jpg",
+          "type": "image",
+          "alt": "Text: Which one slows you down most? A Writing the script, B Recording the voice, C Cutting the video, D Actually posting it"
+        }
+      ],
+      "copy": {
+        "Instagram": "A, B, C or D?\n\nThat’s the job to fix first. Not the one with the most exciting tool, the one that keeps your drafts lying around.\n\nTell us your letter and what you make.\n\n#contentcreator #creatorworkflow #smallteam",
+        "Facebook": "A, B, C or D?\n\nThat’s the job to fix first. Not the one with the most exciting tool, the one that keeps your drafts lying around.\n\nTell us your letter and what you make.\n\nMore: https://aurionfuture.com/?utm_source=facebook&utm_medium=social&utm_campaign=daily&utm_content=slowest-job\n\n#contentcreator #creatorworkflow",
+        "TikTok": "A, B, C or D?\n\nThat’s the job to fix first. Not the one with the most exciting tool, the one that keeps your drafts lying around.\n\nTell us your letter and what you make.\n\n#contentcreator #creatorworkflow #smallteam"
+      }
+    },
+    {
+      "id": "every-tool-has-a-catch",
+      "topic": "Every tool has a catch",
+      "format": "image",
+      "day": 2,
+      "time": "18:30",
+      "ai": false,
+      "media": [
+        {
+          "url": "https://aurionfuture.com/social/taeglich/every-tool-has-a-catch.jpg",
+          "type": "image",
+          "alt": "Text on burnt orange: Every tool has a catch. We write it down."
+        }
+      ],
+      "copy": {
+        "Instagram": "Ad · affiliate links on aurionfuture.com\n\nMost lists of AI tools read as if everything were perfect. Then you pay, and find out in week two what doesn’t work.\n\nOn Aurion Future, every review says what a tool is bad at. Yes, we earn a commission if you buy through our links. The weak points stay in all the same.\n\nWhich tool disappointed you, and why?\n\n#aitools #honestreview #softwarereview",
+        "Facebook": "Ad · affiliate links on aurionfuture.com\n\nMost lists of AI tools read as if everything were perfect. Then you pay, and find out in week two what doesn’t work.\n\nOn Aurion Future, every review says what a tool is bad at. Yes, we earn a commission if you buy through our links. The weak points stay in all the same.\n\nWhich tool disappointed you, and why?\n\nMore: https://aurionfuture.com/?utm_source=facebook&utm_medium=social&utm_campaign=daily&utm_content=every-tool-has-a-catch\n\n#aitools #honestreview",
+        "TikTok": "Ad · affiliate links on aurionfuture.com\n\nMost lists of AI tools read as if everything were perfect. Then you pay, and find out in week two what doesn’t work.\n\nOn Aurion Future, every review says what a tool is bad at. Yes, we earn a commission if you buy through our links. The weak points stay in all the same.\n\nWhich tool disappointed you, and why?\n\n#aitools #honestreview #softwarereview"
+      }
+    },
+    {
+      "id": "reel-good-to-know",
+      "topic": "What the sales page leaves out",
+      "format": "reel",
+      "day": 3,
+      "time": "18:30",
+      "ai": true,
+      "media": [
+        {
+          "url": "https://aurionfuture.com/social/taeglich/reel-good-to-know.mp4",
+          "type": "video"
+        }
+      ],
+      "cover": "https://aurionfuture.com/social/taeglich/reel-good-to-know-cover.jpg",
+      "copy": {
+        "Instagram": "Ad · affiliate links on aurionfuture.com\n\nFour tools we recommend. And the one thing you should know about each before you pay.\n\nSynthesia: in close-ups you can still tell it’s AI.\nElevenLabs: cloning a voice needs a clean recording.\nPictory: it picks clips for you, but check every one.\nAdCreative.ai: unused credits often expire.\n\nAnything to add?\n\nImages created with AI.\n\n#aitools #synthesia #elevenlabs #pictory",
+        "Facebook": "Ad · affiliate links on aurionfuture.com\n\nFour tools we recommend. And the one thing you should know about each before you pay.\n\nSynthesia: in close-ups you can still tell it’s AI.\nElevenLabs: cloning a voice needs a clean recording.\nPictory: it picks clips for you, but check every one.\nAdCreative.ai: unused credits often expire.\n\nAnything to add?\n\nMore: https://aurionfuture.com/?utm_source=facebook&utm_medium=social&utm_campaign=daily&utm_content=good-to-know\n\nImages created with AI.\n\n#aitools #synthesia",
+        "TikTok": "Ad · affiliate links on aurionfuture.com\n\nFour tools we recommend. And the one thing you should know about each before you pay.\n\nSynthesia: in close-ups you can still tell it’s AI.\nElevenLabs: cloning a voice needs a clean recording.\nPictory: it picks clips for you, but check every one.\nAdCreative.ai: unused credits often expire.\n\nAnything to add?\n\nImages created with AI.\n\n#aitools #synthesia #elevenlabs #pictory"
+      }
+    },
+    {
+      "id": "clone-your-voice",
+      "topic": "Clone your voice properly",
+      "format": "carousel",
+      "day": 4,
+      "time": "18:30",
+      "ai": true,
+      "media": [
+        {
+          "url": "https://aurionfuture.com/social/taeglich/clone-your-voice-1.jpg",
+          "type": "image",
+          "alt": "Studio microphone. Text: Clone your voice. Properly."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/clone-your-voice-2.jpg",
+          "type": "image",
+          "alt": "Text: One. Find a quiet room."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/clone-your-voice-3.jpg",
+          "type": "image",
+          "alt": "Text: Two. Keep it short and clean."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/clone-your-voice-4.jpg",
+          "type": "image",
+          "alt": "Text: Three. Write for the ear."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/clone-your-voice-5.jpg",
+          "type": "image",
+          "alt": "Text: Four. Make three takes."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/clone-your-voice-6.jpg",
+          "type": "image",
+          "alt": "Text: Only your own voice."
+        }
+      ],
+      "copy": {
+        "Instagram": "Ad · affiliate links on aurionfuture.com\n\nIf your cloned voice sounds strange, it’s usually the recording.\n\nElevenLabs can only copy what it hears. If it hears your kitchen, you get your kitchen.\n\nFour things that help are in the pictures. And the most important one: only clone your own voice, or one you have permission to use.\n\nHave you tried it yet?\n\nImages created with AI.\n\n#elevenlabs #aivoice #voiceover #podcasting",
+        "Facebook": "Ad · affiliate links on aurionfuture.com\n\nIf your cloned voice sounds strange, it’s usually the recording.\n\nElevenLabs can only copy what it hears. If it hears your kitchen, you get your kitchen.\n\nFour things that help are in the pictures. And the most important one: only clone your own voice, or one you have permission to use.\n\nHave you tried it yet?\n\nMore: https://aurionfuture.com/tools/elevenlabs?utm_source=facebook&utm_medium=social&utm_campaign=daily&utm_content=clone-your-voice\n\nImages created with AI.\n\n#elevenlabs #aivoice",
+        "TikTok": "Ad · affiliate links on aurionfuture.com\n\nIf your cloned voice sounds strange, it’s usually the recording.\n\nElevenLabs can only copy what it hears. If it hears your kitchen, you get your kitchen.\n\nFour things that help are in the pictures. And the most important one: only clone your own voice, or one you have permission to use.\n\nHave you tried it yet?\n\nImages created with AI.\n\n#elevenlabs #aivoice #voiceover #podcasting"
+      }
+    },
+    {
+      "id": "avatar-or-voice",
+      "topic": "Avatar or voiceover?",
+      "format": "carousel",
+      "day": 5,
+      "time": "18:30",
+      "ai": true,
+      "media": [
+        {
+          "url": "https://aurionfuture.com/social/taeglich/avatar-or-voice-1.jpg",
+          "type": "image",
+          "alt": "Cine camera facing an empty director’s chair. Text: Avatar or just a voice?"
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/avatar-or-voice-2.jpg",
+          "type": "image",
+          "alt": "Text: Take an avatar when someone has to explain."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/avatar-or-voice-3.jpg",
+          "type": "image",
+          "alt": "Text: Take a voice when the pictures do the work."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/avatar-or-voice-4.jpg",
+          "type": "image",
+          "alt": "Text: Film yourself if it’s personal."
+        }
+      ],
+      "copy": {
+        "Instagram": "Ad · affiliate links on aurionfuture.com\n\nNot every video needs a face. And not every video without a face needs an avatar.\n\nExplaining something: avatar. Showing something: voice over footage. Something personal: you, on your phone, badly lit. That still works best.\n\nWhat do you use at the moment?\n\nImages created with AI.\n\n#synthesia #aivideo #videomarketing #onlinecourse",
+        "Facebook": "Ad · affiliate links on aurionfuture.com\n\nNot every video needs a face. And not every video without a face needs an avatar.\n\nExplaining something: avatar. Showing something: voice over footage. Something personal: you, on your phone, badly lit. That still works best.\n\nWhat do you use at the moment?\n\nMore: https://aurionfuture.com/tools/synthesia?utm_source=facebook&utm_medium=social&utm_campaign=daily&utm_content=avatar-or-voice\n\nImages created with AI.\n\n#synthesia #aivideo",
+        "TikTok": "Ad · affiliate links on aurionfuture.com\n\nNot every video needs a face. And not every video without a face needs an avatar.\n\nExplaining something: avatar. Showing something: voice over footage. Something personal: you, on your phone, badly lit. That still works best.\n\nWhat do you use at the moment?\n\nImages created with AI.\n\n#synthesia #aivideo #videomarketing #onlinecourse"
+      }
+    },
+    {
+      "id": "write-for-listening",
+      "topic": "Write for listening",
+      "format": "image",
+      "day": 6,
+      "time": "18:30",
+      "ai": false,
+      "media": [
+        {
+          "url": "https://aurionfuture.com/social/taeglich/write-for-listening.jpg",
+          "type": "image",
+          "alt": "Text: Before: In this video, we will be taking a closer look at some of the most common mistakes. After: Three mistakes. The first one costs you an hour a day."
+        }
+      ],
+      "copy": {
+        "Instagram": "Read your script out loud before you record it. Wherever you run out of breath, the sentence is too long.\n\nNobody listens to an announcement. Start with the thing itself.\n\nWhat’s the first sentence of your last video?\n\n#scriptwriting #hooks #shortformvideo #copywriting",
+        "Facebook": "Read your script out loud before you record it. Wherever you run out of breath, the sentence is too long.\n\nNobody listens to an announcement. Start with the thing itself.\n\nWhat’s the first sentence of your last video?\n\nMore: https://aurionfuture.com/blog/how-to-make-faceless-content-with-ai?utm_source=facebook&utm_medium=social&utm_campaign=daily&utm_content=write-for-listening\n\n#scriptwriting #hooks",
+        "TikTok": "Read your script out loud before you record it. Wherever you run out of breath, the sentence is too long.\n\nNobody listens to an announcement. Start with the thing itself.\n\nWhat’s the first sentence of your last video?\n\n#scriptwriting #hooks #shortformvideo #copywriting"
+      }
+    },
+    {
+      "id": "one-recording",
+      "topic": "One recording, a week of posts",
+      "format": "carousel",
+      "day": 7,
+      "time": "18:30",
+      "ai": true,
+      "media": [
+        {
+          "url": "https://aurionfuture.com/social/taeglich/one-recording-1.jpg",
+          "type": "image",
+          "alt": "Film strips laid out beside scissors. Text: One recording. A week of posts."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/one-recording-2.jpg",
+          "type": "image",
+          "alt": "Text: Let the tool pick."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/one-recording-3.jpg",
+          "type": "image",
+          "alt": "Text: Cut the run-up."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/one-recording-4.jpg",
+          "type": "image",
+          "alt": "Text: Read the captions."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/one-recording-5.jpg",
+          "type": "image",
+          "alt": "Text: Throw half of it away."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/one-recording-6.jpg",
+          "type": "image",
+          "alt": "Text: What was your last long recording?"
+        }
+      ],
+      "copy": {
+        "Instagram": "Ad · affiliate links on aurionfuture.com\n\nA podcast, a webinar, a long call you recorded: there are usually several short posts in it.\n\nPictory takes over the tedious part. It finds candidates and writes captions. Which ones are good is still your decision.\n\nA good rule of thumb: throw half of them away.\n\nWhat do you have lying around?\n\nImages created with AI.\n\n#contentrepurposing #pictory #shortvideo #podcast",
+        "Facebook": "Ad · affiliate links on aurionfuture.com\n\nA podcast, a webinar, a long call you recorded: there are usually several short posts in it.\n\nPictory takes over the tedious part. It finds candidates and writes captions. Which ones are good is still your decision.\n\nA good rule of thumb: throw half of them away.\n\nWhat do you have lying around?\n\nMore: https://aurionfuture.com/tools/pictory?utm_source=facebook&utm_medium=social&utm_campaign=daily&utm_content=one-recording\n\nImages created with AI.\n\n#contentrepurposing #pictory",
+        "TikTok": "Ad · affiliate links on aurionfuture.com\n\nA podcast, a webinar, a long call you recorded: there are usually several short posts in it.\n\nPictory takes over the tedious part. It finds candidates and writes captions. Which ones are good is still your decision.\n\nA good rule of thumb: throw half of them away.\n\nWhat do you have lying around?\n\nImages created with AI.\n\n#contentrepurposing #pictory #shortvideo #podcast"
+      }
+    },
+    {
+      "id": "cancel-one",
+      "topic": "Cancel one subscription",
+      "format": "image",
+      "day": 8,
+      "time": "18:30",
+      "ai": false,
+      "media": [
+        {
+          "url": "https://aurionfuture.com/social/taeglich/cancel-one.jpg",
+          "type": "image",
+          "alt": "Text: Cancel one tool today. Did you open it in the last 30 days? Would you notice if it were gone? Does another tool you pay for do the same?"
+        }
+      ],
+      "copy": {
+        "Instagram": "Strange advice from a site that recommends tools. We mean it.\n\nOpen your bank statement and look for the small monthly amounts. Three questions for each one: opened in the last 30 days? Would you notice if it were gone? Does something else already do the job?\n\nExport your data first, then cancel.\n\nHow many did you find?\n\n#subscriptions #smallbusiness #solopreneur #productivity",
+        "Facebook": "Strange advice from a site that recommends tools. We mean it.\n\nOpen your bank statement and look for the small monthly amounts. Three questions for each one: opened in the last 30 days? Would you notice if it were gone? Does something else already do the job?\n\nExport your data first, then cancel.\n\nHow many did you find?\n\nMore: https://aurionfuture.com/?utm_source=facebook&utm_medium=social&utm_campaign=daily&utm_content=cancel-one\n\n#subscriptions #smallbusiness",
+        "TikTok": "Strange advice from a site that recommends tools. We mean it.\n\nOpen your bank statement and look for the small monthly amounts. Three questions for each one: opened in the last 30 days? Would you notice if it were gone? Does something else already do the job?\n\nExport your data first, then cancel.\n\nHow many did you find?\n\n#subscriptions #smallbusiness #solopreneur #productivity"
+      }
+    },
+    {
+      "id": "reel-four-jobs",
+      "topic": "Four jobs, one person",
+      "format": "reel",
+      "day": 9,
+      "time": "18:30",
+      "ai": true,
+      "media": [
+        {
+          "url": "https://aurionfuture.com/social/taeglich/reel-four-jobs.mp4",
+          "type": "video"
+        }
+      ],
+      "cover": "https://aurionfuture.com/social/taeglich/reel-four-jobs-cover.jpg",
+      "copy": {
+        "Instagram": "Ad · affiliate links on aurionfuture.com\n\nWriter, speaker, editor, web designer. If you work alone, that’s all you.\n\nWritesonic for the first draft. ElevenLabs for the voice. Pictory for the clips. Framer for the page.\n\nNone of them makes the decisions for you. They just take over the part that takes for ever.\n\nWhich job would you hand over first?\n\nImages created with AI.\n\n#solopreneur #aitools #contentcreator #framer",
+        "Facebook": "Ad · affiliate links on aurionfuture.com\n\nWriter, speaker, editor, web designer. If you work alone, that’s all you.\n\nWritesonic for the first draft. ElevenLabs for the voice. Pictory for the clips. Framer for the page.\n\nNone of them makes the decisions for you. They just take over the part that takes for ever.\n\nWhich job would you hand over first?\n\nMore: https://aurionfuture.com/blog/7-ai-tools-that-replaced-my-content-team?utm_source=facebook&utm_medium=social&utm_campaign=daily&utm_content=four-jobs\n\nImages created with AI.\n\n#solopreneur #aitools",
+        "TikTok": "Ad · affiliate links on aurionfuture.com\n\nWriter, speaker, editor, web designer. If you work alone, that’s all you.\n\nWritesonic for the first draft. ElevenLabs for the voice. Pictory for the clips. Framer for the page.\n\nNone of them makes the decisions for you. They just take over the part that takes for ever.\n\nWhich job would you hand over first?\n\nImages created with AI.\n\n#solopreneur #aitools #contentcreator #framer"
+      }
+    },
+    {
+      "id": "before-you-pay",
+      "topic": "Five questions before you pay",
+      "format": "carousel",
+      "day": 10,
+      "time": "18:30",
+      "ai": false,
+      "media": [
+        {
+          "url": "https://aurionfuture.com/social/taeglich/before-you-pay-1.jpg",
+          "type": "image",
+          "alt": "Text: Five questions before you pay for an AI tool"
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/before-you-pay-2.jpg",
+          "type": "image",
+          "alt": "Text: One. Can you test it with real work?"
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/before-you-pay-3.jpg",
+          "type": "image",
+          "alt": "Text: Two. What happens to unused credits?"
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/before-you-pay-4.jpg",
+          "type": "image",
+          "alt": "Text: Three. May you use the result commercially?"
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/before-you-pay-5.jpg",
+          "type": "image",
+          "alt": "Text: Four. Can you get your things out?"
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/before-you-pay-6.jpg",
+          "type": "image",
+          "alt": "Text: Five. How do you cancel?"
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/before-you-pay-7.jpg",
+          "type": "image",
+          "alt": "Text: Save this for the next trial."
+        }
+      ],
+      "copy": {
+        "Instagram": "The demo always works. That’s what it’s for.\n\nBefore you pay for an AI tool, take five minutes for these questions. The one about credits and the one about commercial use catch most people out.\n\nWhat would be your number six?\n\n#aitools #softwaretips #smallbusiness #creators",
+        "Facebook": "The demo always works. That’s what it’s for.\n\nBefore you pay for an AI tool, take five minutes for these questions. The one about credits and the one about commercial use catch most people out.\n\nWhat would be your number six?\n\nMore: https://aurionfuture.com/?utm_source=facebook&utm_medium=social&utm_campaign=daily&utm_content=before-you-pay\n\n#aitools #softwaretips",
+        "TikTok": "The demo always works. That’s what it’s for.\n\nBefore you pay for an AI tool, take five minutes for these questions. The one about credits and the one about commercial use catch most people out.\n\nWhat would be your number six?\n\n#aitools #softwaretips #smallbusiness #creators"
+      }
+    },
+    {
+      "id": "reel-where-to-start",
+      "topic": "Where would you start?",
+      "format": "reel",
+      "day": 11,
+      "time": "18:30",
+      "ai": true,
+      "media": [
+        {
+          "url": "https://aurionfuture.com/social/taeglich/reel-where-to-start.mp4",
+          "type": "video"
+        }
+      ],
+      "cover": "https://aurionfuture.com/social/taeglich/reel-where-to-start-cover.jpg",
+      "copy": {
+        "Instagram": "Ad · affiliate links on aurionfuture.com\n\nDon’t start with the tool. Start with what annoys you.\n\nDon’t want to be on camera: Synthesia.\nNo website yet: Framer.\nTired of copy and paste: Make.\nNeed a lot of ad variants: AdCreative.ai.\n\nEach one has a catch, and it’s in our reviews.\n\nWhat annoys you most right now?\n\nImages created with AI.\n\n#aitools #synthesia #framer #automation",
+        "Facebook": "Ad · affiliate links on aurionfuture.com\n\nDon’t start with the tool. Start with what annoys you.\n\nDon’t want to be on camera: Synthesia.\nNo website yet: Framer.\nTired of copy and paste: Make.\nNeed a lot of ad variants: AdCreative.ai.\n\nEach one has a catch, and it’s in our reviews.\n\nWhat annoys you most right now?\n\nMore: https://aurionfuture.com/?utm_source=facebook&utm_medium=social&utm_campaign=daily&utm_content=where-to-start\n\nImages created with AI.\n\n#aitools #synthesia",
+        "TikTok": "Ad · affiliate links on aurionfuture.com\n\nDon’t start with the tool. Start with what annoys you.\n\nDon’t want to be on camera: Synthesia.\nNo website yet: Framer.\nTired of copy and paste: Make.\nNeed a lot of ad variants: AdCreative.ai.\n\nEach one has a catch, and it’s in our reviews.\n\nWhat annoys you most right now?\n\nImages created with AI.\n\n#aitools #synthesia #framer #automation"
+      }
+    },
+    {
+      "id": "automate-first",
+      "topic": "What to automate first",
+      "format": "carousel",
+      "day": 12,
+      "time": "18:30",
+      "ai": true,
+      "media": [
+        {
+          "url": "https://aurionfuture.com/social/taeglich/automate-first-1.jpg",
+          "type": "image",
+          "alt": "Brass clockwork linked by thread to a card and a key. Text: What to automate first"
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/automate-first-2.jpg",
+          "type": "image",
+          "alt": "Text: One. New enquiry."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/automate-first-3.jpg",
+          "type": "image",
+          "alt": "Text: Two. Finished clip."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/automate-first-4.jpg",
+          "type": "image",
+          "alt": "Text: Three. Monday list."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/automate-first-5.jpg",
+          "type": "image",
+          "alt": "Text: With Make. Plan an afternoon."
+        }
+      ],
+      "copy": {
+        "Instagram": "Ad · affiliate links on aurionfuture.com\n\nAutomation goes wrong when you start with the big plan.\n\nTake something small that you do every week. A form that ends up in a table. A folder that reminds you. A list on Monday morning.\n\nYou can build all three with Make. Give yourself an afternoon to learn it, and let the first one run for a week before you build the next.\n\nWhat do you copy by hand every week?\n\nImages created with AI.\n\n#automation #makecom #nocode #productivity",
+        "Facebook": "Ad · affiliate links on aurionfuture.com\n\nAutomation goes wrong when you start with the big plan.\n\nTake something small that you do every week. A form that ends up in a table. A folder that reminds you. A list on Monday morning.\n\nYou can build all three with Make. Give yourself an afternoon to learn it, and let the first one run for a week before you build the next.\n\nWhat do you copy by hand every week?\n\nMore: https://aurionfuture.com/tools/make?utm_source=facebook&utm_medium=social&utm_campaign=daily&utm_content=automate-first\n\nImages created with AI.\n\n#automation #makecom",
+        "TikTok": "Ad · affiliate links on aurionfuture.com\n\nAutomation goes wrong when you start with the big plan.\n\nTake something small that you do every week. A form that ends up in a table. A folder that reminds you. A list on Monday morning.\n\nYou can build all three with Make. Give yourself an afternoon to learn it, and let the first one run for a week before you build the next.\n\nWhat do you copy by hand every week?\n\nImages created with AI.\n\n#automation #makecom #nocode #productivity"
+      }
+    },
+    {
+      "id": "first-look-postiz",
+      "topic": "First look: Postiz",
+      "format": "carousel",
+      "day": 13,
+      "time": "18:30",
+      "ai": false,
+      "media": [
+        {
+          "url": "https://aurionfuture.com/social/taeglich/first-look-postiz-1.jpg",
+          "type": "image",
+          "alt": "Text: First look. Postiz. One calendar for all your social channels."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/first-look-postiz-2.jpg",
+          "type": "image",
+          "alt": "Text: Plan once, post everywhere."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/first-look-postiz-3.jpg",
+          "type": "image",
+          "alt": "Text: It’s open source."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/first-look-postiz-4.jpg",
+          "type": "image",
+          "alt": "Text: What to check: your channels."
+        },
+        {
+          "url": "https://aurionfuture.com/social/taeglich/first-look-postiz-5.jpg",
+          "type": "image",
+          "alt": "Text: No score yet."
+        }
+      ],
+      "copy": {
+        "Instagram": "Ad · affiliate links on aurionfuture.com\n\nNew on our site: a first look at Postiz, a calendar for planning posts across several channels.\n\nWe haven’t given it a score. We’re connecting it to our own workflow right now, and a rating after a few days wouldn’t be worth much.\n\nWhat do you use to plan your posts? A tool, a table, or your memory?\n\n#postiz #socialmediamanagement #opensource #contentplanning",
+        "Facebook": "Ad · affiliate links on aurionfuture.com\n\nNew on our site: a first look at Postiz, a calendar for planning posts across several channels.\n\nWe haven’t given it a score. We’re connecting it to our own workflow right now, and a rating after a few days wouldn’t be worth much.\n\nWhat do you use to plan your posts? A tool, a table, or your memory?\n\nMore: https://aurionfuture.com/tools/postiz?utm_source=facebook&utm_medium=social&utm_campaign=daily&utm_content=first-look-postiz\n\n#postiz #socialmediamanagement",
+        "TikTok": "Ad · affiliate links on aurionfuture.com\n\nNew on our site: a first look at Postiz, a calendar for planning posts across several channels.\n\nWe haven’t given it a score. We’re connecting it to our own workflow right now, and a rating after a few days wouldn’t be worth much.\n\nWhat do you use to plan your posts? A tool, a table, or your memory?\n\n#postiz #socialmediamanagement #opensource #contentplanning"
+      }
+    }
+  ]
+}

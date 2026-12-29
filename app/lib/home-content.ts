@@ -104,8 +104,9 @@ export const ratingCriteria = [
 ];
 
 export const socials = [
-  { label: 'TikTok', href: 'https://www.tiktok.com/@aurion.future', brand: 'tiktok.com' },
-  { label: 'Instagram', href: 'https://www.instagram.com/aurion.future', brand: 'instagram.com' }
+  // TikTok (https://www.tiktok.com/@aurion.future) and YouTube follow once the channels exist.
+  { label: 'Instagram', href: 'https://www.instagram.com/aurion.future', brand: 'instagram.com' },
+  { label: 'Facebook', href: 'https://www.facebook.com/aurion.future', brand: 'facebook.com' }
 ];
 
 export const footerLinks = {

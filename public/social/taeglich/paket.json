@@ -26,10 +26,6 @@
       {
         "label": "Kanäle in Postiz verbinden und in AION zuordnen",
         "done": false
-      },
-      {
-        "label": "Partnerlink für Postiz eintragen, sobald er freigegeben ist",
-        "done": false
       }
     ]
   },
@@ -441,7 +437,7 @@
     },
     {
       "id": "first-look-postiz",
-      "topic": "First look: Postiz",
+      "topic": "Review: Postiz",
       "format": "carousel",
       "day": 13,
       "time": "18:30",
@@ -450,7 +446,7 @@
         {
           "url": "https://aurionfuture.com/social/taeglich/first-look-postiz-1.jpg",
           "type": "image",
-          "alt": "Text: First look. Postiz. One calendar for all your social channels."
+          "alt": "Text: New review. Postiz. One calendar for all your social channels."
         },
         {
           "url": "https://aurionfuture.com/social/taeglich/first-look-postiz-2.jpg",
@@ -460,23 +456,23 @@
         {
           "url": "https://aurionfuture.com/social/taeglich/first-look-postiz-3.jpg",
           "type": "image",
-          "alt": "Text: It’s open source."
+          "alt": "Text: Why we use it. It fits our workflow."
         },
         {
           "url": "https://aurionfuture.com/social/taeglich/first-look-postiz-4.jpg",
           "type": "image",
-          "alt": "Text: What to check: your channels."
+          "alt": "Text: The catch. The setup."
         },
         {
           "url": "https://aurionfuture.com/social/taeglich/first-look-postiz-5.jpg",
           "type": "image",
-          "alt": "Text: No score yet."
+          "alt": "Text: 4.5 out of 5. An early score from our first posts."
         }
       ],
       "copy": {
-        "Instagram": "Ad · affiliate links on aurionfuture.com\n\nNew on our site: a first look at Postiz, a calendar for planning posts across several channels.\n\nWe haven’t given it a score. We’re connecting it to our own workflow right now, and a rating after a few days wouldn’t be worth much.\n\nWhat do you use to plan your posts? A tool, a table, or your memory?\n\n#postiz #socialmediamanagement #opensource #contentplanning",
-        "Facebook": "Ad · affiliate links on aurionfuture.com\n\nNew on our site: a first look at Postiz, a calendar for planning posts across several channels.\n\nWe haven’t given it a score. We’re connecting it to our own workflow right now, and a rating after a few days wouldn’t be worth much.\n\nWhat do you use to plan your posts? A tool, a table, or your memory?\n\nMore: https://aurionfuture.com/tools/postiz?utm_source=facebook&utm_medium=social&utm_campaign=daily&utm_content=first-look-postiz\n\n#postiz #socialmediamanagement",
-        "TikTok": "Ad · affiliate links on aurionfuture.com\n\nNew on our site: a first look at Postiz, a calendar for planning posts across several channels.\n\nWe haven’t given it a score. We’re connecting it to our own workflow right now, and a rating after a few days wouldn’t be worth much.\n\nWhat do you use to plan your posts? A tool, a table, or your memory?\n\n#postiz #socialmediamanagement #opensource #contentplanning"
+        "Instagram": "Ad · affiliate links on aurionfuture.com\n\nThis post was published with the tool it’s about.\n\nWe use Postiz to publish for several brands from one calendar. Once everything is connected, it simply runs. Getting there takes patience: every account separately, and Instagram has to be a professional account.\n\nOur score so far: 4.5 out of 5. It’s an early one, and the full review is on our site.\n\nWhat do you use to plan your posts? A tool, a table, or your memory?\n\n#postiz #socialmediamanagement #opensource #contentplanning",
+        "Facebook": "Ad · affiliate links on aurionfuture.com\n\nThis post was published with the tool it’s about.\n\nWe use Postiz to publish for several brands from one calendar. Once everything is connected, it simply runs. Getting there takes patience: every account separately, and Instagram has to be a professional account.\n\nOur score so far: 4.5 out of 5. It’s an early one, and the full review is on our site.\n\nWhat do you use to plan your posts? A tool, a table, or your memory?\n\nMore: https://aurionfuture.com/tools/postiz?utm_source=facebook&utm_medium=social&utm_campaign=daily&utm_content=first-look-postiz\n\n#postiz #socialmediamanagement",
+        "TikTok": "Ad · affiliate links on aurionfuture.com\n\nThis post was published with the tool it’s about.\n\nWe use Postiz to publish for several brands from one calendar. Once everything is connected, it simply runs. Getting there takes patience: every account separately, and Instagram has to be a professional account.\n\nOur score so far: 4.5 out of 5. It’s an early one, and the full review is on our site.\n\nWhat do you use to plan your posts? A tool, a table, or your memory?\n\n#postiz #socialmediamanagement #opensource #contentplanning"
       }
     }
   ]

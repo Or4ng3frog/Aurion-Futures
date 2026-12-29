@@ -13,6 +13,7 @@ import HowWePick from './components/home/HowWePick';
 import JournalSection from './components/home/JournalSection';
 import FinalCta from './components/home/FinalCta';
 import NewsletterSignup from './components/NewsletterSignup';
+import { newsletterReady } from './lib/newsletter';
 
 export default function Home() {
   return (
@@ -23,7 +24,7 @@ export default function Home() {
       <HowWePick />
       <WorkflowSection />
       <JournalSection />
-      <NewsletterSignup />
+      {newsletterReady && <NewsletterSignup />}
       <FinalCta />
     </Shell>
   );

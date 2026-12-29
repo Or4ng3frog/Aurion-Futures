@@ -21,11 +21,14 @@ const toolCovers: Record<string, string> = {
 };
 
 export function toolCover(slug: string) {
+  // Reuse the editorial automation cover until the dedicated Postiz image is ready.
+  const file = slug === 'postiz' ? 'make' : slug;
   return {
-    src: `/images/${slug}.webp`,
+    src: `/images/${file}.webp`,
+    og: file,
     width: 1600,
     height: 1063,
-    alt: toolCovers[slug] ?? ''
+    alt: toolCovers[file] ?? ''
   };
 }
 

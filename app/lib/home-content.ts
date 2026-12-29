@@ -21,7 +21,8 @@ export const trustLogos = [
   'writesonic',
   'adcreative',
   'framer',
-  'make'
+  'make',
+  'postiz'
 ];
 
 /* Workflow: each stage maps to the recommended tool slugs. */
@@ -74,7 +75,7 @@ export const workflow: WorkflowStep[] = [
     title: 'Automation',
     icon: 'Workflow',
     body: 'Connect the tools so publishing, syncing and follow-up emails run without manual steps.',
-    toolSlugs: ['make']
+    toolSlugs: ['make', 'postiz']
   }
 ];
 
@@ -82,7 +83,7 @@ export const workflow: WorkflowStep[] = [
 export const principles = [
   {
     title: 'We use it ourselves',
-    body: 'A tool only goes on this list after we have used it in our own projects. If we have not shipped something with it, it is not here.'
+    body: 'We use or actively evaluate each tool in our own projects. First looks are clearly marked and remain unscored until hands-on testing is complete.'
   },
   {
     title: 'We say what it is bad at',

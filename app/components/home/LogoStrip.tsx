@@ -8,10 +8,10 @@ export default function LogoStrip() {
     .filter((t): t is NonNullable<typeof t> => Boolean(t));
 
   return (
-    <section aria-label="Tools reviewed" className="mx-auto max-w-6xl px-5 py-10 lg:px-8">
+    <section aria-label="Tools in the stack" className="mx-auto max-w-6xl px-5 py-10 lg:px-8">
       <div className="flex flex-col gap-5 md:flex-row md:items-center md:gap-10">
         <p className="shrink-0 text-xs font-bold uppercase tracking-[0.2em] text-ink3">
-          Reviewed here
+          Featured here
         </p>
         <ul className="flex flex-wrap items-center gap-x-7 gap-y-3">
           {items.map((t) => (

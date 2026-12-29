@@ -105,7 +105,6 @@ export const ratingCriteria = [
 
 export const socials = [
   { label: 'TikTok', href: 'https://www.tiktok.com/@aurion.future', brand: 'tiktok.com' },
-  { label: 'YouTube', href: 'https://www.youtube.com/@aurion.future', brand: 'youtube.com' },
   { label: 'Instagram', href: 'https://www.instagram.com/aurion.future', brand: 'instagram.com' }
 ];
 

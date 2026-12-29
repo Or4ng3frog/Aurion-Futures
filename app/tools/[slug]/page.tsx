@@ -4,7 +4,7 @@ import Image from 'next/image';
 import Shell from '../../components/Shell';
 import { tools, getTool, affiliateLink, hasAffiliateLink } from '../../lib/tools';
 import ToolLogo from '../../components/ToolLogo';
-import { toolCover } from '../../lib/media';
+import { toolCover, toolScreen } from '../../lib/media';
 
 export function generateStaticParams() {
   return tools.map((t) => ({ slug: t.slug }));
@@ -97,6 +97,7 @@ export default async function ToolPage({ params }: PageProps) {
   };
 
   const cover = toolCover(tool.slug);
+  const screen = toolScreen(tool.slug);
 
   return (
     <Shell>
@@ -184,6 +185,28 @@ export default async function ToolPage({ params }: PageProps) {
             </div>
           ))}
         </section>
+
+        {/* product screenshot */}
+        {screen && (
+          <section className="pt-14">
+            <h2 className="font-display text-4xl font-medium tracking-tight text-ink">Inside {tool.name}</h2>
+            <figure className="mt-6">
+              <a href={screen.src} target="_blank" rel="noopener" aria-label={`Open the ${tool.name} screenshot in full size`}
+                className="block overflow-hidden border border-line bg-paper2">
+                <Image src={screen.src} width={screen.width} height={screen.height} alt={screen.alt}
+                  sizes="(min-width: 1152px) 1088px, 100vw" className="h-auto w-full" />
+              </a>
+              <figcaption className="mt-4 flex flex-col gap-2 md:flex-row md:items-baseline md:justify-between md:gap-10">
+                <span className="max-w-2xl leading-7 text-ink2">{screen.caption}</span>
+                <span className="text-xs leading-5 text-ink3 md:shrink-0">
+                  Screenshot: {tool.name}, via{' '}
+                  <a href={screen.sourceUrl} target="_blank" rel="nofollow noopener noreferrer" className="underline underline-offset-2 hover:text-ink">{screen.source}</a>
+                  , December 2026
+                </span>
+              </figcaption>
+            </figure>
+          </section>
+        )}
 
         {/* body */}
         <div className="grid gap-12 py-14 lg:grid-cols-12">

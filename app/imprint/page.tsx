@@ -29,13 +29,6 @@ export default function ImprintPage() {
       <h2>Responsible for content pursuant to § 18 (2) MStV</h2>
       <p>Dennis Klahn, address as above.</p>
 
-      <h2>EU Dispute Resolution</h2>
-      <p>
-        The European Commission provides a platform for online dispute resolution (ODR):{' '}
-        <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener noreferrer">
-          https://ec.europa.eu/consumers/odr
-        </a>. Our email address can be found above.
-      </p>
 
       <h2>Consumer Dispute Resolution / Universal Arbitration Board</h2>
       <p>
